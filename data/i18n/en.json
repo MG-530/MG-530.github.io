@@ -7,7 +7,9 @@
     "home": "Home",
     "projects": "Projects",
     "certificates": "Certificates",
-    "experience": "Experience"
+    "experience": "Experience",
+    "blog": "Blog",
+    "now": "Now"
   },
   "footer": {
     "tagline": "Built with care. Powered by code."
@@ -30,7 +32,10 @@
     "contact": "Contact",
     "emailWord": "email",
     "gpa": "GPA",
-    "openToRoles": "Open to AI/ML, Python, and automation roles — internships, freelance, or research collaborations."
+    "openToRoles": "Open to AI/ML, Python, and automation roles — internships, freelance, or research collaborations.",
+    "openToWork": "Open to Work",
+    "copyEmail": "Copy Email",
+    "skillsRadar": "Skills Radar"
   },
   "projects": {
     "title": "Projects & Work",
@@ -70,5 +75,39 @@
     "Advanced": "Advanced",
     "Intermediate": "Intermediate",
     "Basic": "Basic"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Technical notes on Django, ML, RPA, and whatever I'm learning.",
+    "readMore": "Read",
+    "backToAll": "All posts",
+    "empty": "No posts yet — coming soon."
+  },
+  "now": {
+    "title": "What I'm doing now",
+    "subtitle": "A snapshot of my current focus.",
+    "updated": "Updated"
+  },
+  "palette": {
+    "navigate": "navigate",
+    "select": "select",
+    "goHome": "Go to Home",
+    "goProjects": "Go to Projects",
+    "goBlog": "Go to Blog",
+    "goCerts": "Go to Certificates",
+    "goExperience": "Go to Experience",
+    "goNow": "Go to Now page",
+    "copyEmail": "Copy email address",
+    "downloadResume": "Download resume",
+    "toggleTheme": "Toggle dark / light theme",
+    "switchLang": "Switch language"
+  },
+  "toast": {
+    "emailCopied": "Email copied to clipboard",
+    "copyFailed": "Could not copy — long-press to copy manually"
+  },
+  "notFound": {
+    "message": "This page does not exist — $ cat /dev/null",
+    "home": "Back to Home"
   }
 }

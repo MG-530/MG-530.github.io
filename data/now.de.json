@@ -1,0 +1,39 @@
+{
+  "title": "Was ich jetzt mache",
+  "subtitle": "Ein Snapshot meiner aktuellen Fokus-Themen — inspiriert von nownownow.com.",
+  "updated": "Oktober 2026",
+  "sections": [
+    {
+      "heading": "Am Bauen",
+      "items": [
+        "E-Commerce-System und Online-Shop",
+        "Gebäudeverwaltungs- und Smart-Home-Automatisierungssystem",
+        "Diese Website — i18n, SEO und kleine QoL-Verbesserungen"
+      ]
+    },
+    {
+      "heading": "Am Lernen",
+      "items": [
+        "RAG-Pipelines und LLM-Tooling in echten Anwendungen",
+        "Computer Vision mit OpenCV — die Brücke zwischen Bildverarbeitung und ML",
+        "Tiefere PyTorch-Workflows für Tabellen- und Vision-Aufgaben"
+      ]
+    },
+    {
+      "heading": "Am Schreiben",
+      "items": [
+        "Ein neues Paper über smarte Wasserverbrauchs-Kontrolle beim Geschirrspülen mit Computer Vision",
+        "Eine kurze Notiz über Soft Clustering"
+      ]
+    },
+    {
+      "heading": "Privat",
+      "items": [
+        "Kürzlich B.Sc. Informatik abgeschlossen (Universität Guilan)",
+        "Sitz in Iran — offen für Remote-Rollen in KI/ML und Python",
+        "Lese Forschungsarbeiten zu Fuzzy-Clustering und Retrieval-Augmented Generation",
+        "Lerne Deutsch"
+      ]
+    }
+  ]
+}

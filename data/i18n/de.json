@@ -7,7 +7,9 @@
     "home": "Start",
     "projects": "Projekte",
     "certificates": "Zertifikate",
-    "experience": "Erfahrung"
+    "experience": "Erfahrung",
+    "blog": "Blog",
+    "now": "Jetzt"
   },
   "footer": {
     "tagline": "Mit Sorgfalt erstellt. Angetrieben von Code."
@@ -30,7 +32,10 @@
     "contact": "Kontakt",
     "emailWord": "E-Mail",
     "gpa": "Note",
-    "openToRoles": "Offen für KI/ML-, Python- und Automatisierungsrollen — Praktika, Freelance oder Forschungskooperationen."
+    "openToRoles": "Offen für KI/ML-, Python- und Automatisierungsrollen — Praktika, Freelance oder Forschungskooperationen.",
+    "openToWork": "Offen für Arbeit",
+    "copyEmail": "E-Mail kopieren",
+    "skillsRadar": "Fähigkeiten-Radar"
   },
   "projects": {
     "title": "Projekte & Arbeiten",
@@ -70,5 +75,39 @@
     "Advanced": "Fortgeschritten",
     "Intermediate": "Mittelstufe",
     "Basic": "Grundlagen"
+  },
+  "blog": {
+    "title": "Blog",
+    "subtitle": "Technische Notizen zu Django, ML, RPA und allem, was ich gerade lerne.",
+    "readMore": "Lesen",
+    "backToAll": "Alle Beiträge",
+    "empty": "Noch keine Beiträge — demnächst."
+  },
+  "now": {
+    "title": "Was ich jetzt mache",
+    "subtitle": "Ein Snapshot meiner aktuellen Fokus-Themen.",
+    "updated": "Aktualisiert"
+  },
+  "palette": {
+    "navigate": "navigieren",
+    "select": "auswählen",
+    "goHome": "Zur Startseite",
+    "goProjects": "Zu den Projekten",
+    "goBlog": "Zum Blog",
+    "goCerts": "Zu den Zertifikaten",
+    "goExperience": "Zur Erfahrung",
+    "goNow": "Zur Now-Seite",
+    "copyEmail": "E-Mail-Adresse kopieren",
+    "downloadResume": "Lebenslauf herunterladen",
+    "toggleTheme": "Dunkles / helles Theme umschalten",
+    "switchLang": "Sprache wechseln"
+  },
+  "toast": {
+    "emailCopied": "E-Mail in die Zwischenablage kopiert",
+    "copyFailed": "Kopieren fehlgeschlagen — lange drücken zum manuellen Kopieren"
+  },
+  "notFound": {
+    "message": "Diese Seite existiert nicht — $ cat /dev/null",
+    "home": "Zurück zur Startseite"
   }
 }

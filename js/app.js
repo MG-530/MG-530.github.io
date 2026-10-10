@@ -1,23 +1,30 @@
-import { renderHome } from './pages/home.js';
+import { renderHome, initHomePage } from './pages/home.js';
 import { renderProjects, initProjectsPage } from './pages/projects.js';
 import { renderCertificates, initCertificatesPage } from './pages/certificates.js';
 import { renderExperience } from './pages/experience.js';
+import { renderBlog, initBlogPage } from './pages/blog.js';
+import { renderNow } from './pages/now.js';
+import { renderNotFound } from './pages/notfound.js';
 
 import { initTheme } from './theme.js';
 import { initI18n, setLang, getLang, onLangChange, applyStaticTranslations } from './i18n.js';
+import { initPalette } from './palette.js';
 
 const app = document.getElementById('app');
 
 const routes = {
-  '/': { render: renderHome },
+  '/': { render: renderHome, init: initHomePage },
   '/projects': { render: renderProjects, init: initProjectsPage },
+  '/blog': { render: renderBlog, init: initBlogPage },
   '/certificates': { render: renderCertificates, init: initCertificatesPage },
   '/experience': { render: renderExperience },
+  '/now': { render: renderNow },
 };
 
 function getRoute() {
   const hash = window.location.hash.slice(1) || '/';
-  return hash;
+  const base = '/' + hash.split('/').filter(Boolean).slice(0, 1).join('');
+  return base === '/' ? '/' : base;
 }
 
 function updateActiveLink(path) {
@@ -33,21 +40,27 @@ function updateActiveLink(path) {
 
 async function router() {
   const path = getRoute();
-  const route = routes[path] || routes['/'];
+  const route = routes[path];
+  const is404 = !route;
 
   app.innerHTML = '<div class="page-loading"><div class="loading-spinner"></div></div>';
   app.classList.remove('page-enter');
   void app.offsetWidth;
 
-  const content = await route.render();
+  const content = is404 ? await renderNotFound() : await route.render();
   app.innerHTML = content;
   app.classList.add('page-enter');
 
-  if (route.init) {
+  if (!is404 && route.init) {
     route.init();
   }
+  if (is404) {
+    document.getElementById('nf-home')?.addEventListener('click', () => {
+      window.location.hash = '#/';
+    });
+  }
 
-  updateActiveLink(path);
+  updateActiveLink(is404 ? '' : path);
   observeFadeElements();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
@@ -147,6 +160,7 @@ function initLangSwitcher() {
 initTheme();
 initI18n().then(() => {
   initLangSwitcher();
+  initPalette();
   router();
 });
 window.addEventListener('hashchange', router);

@@ -1,0 +1,39 @@
+{
+  "title": "What I'm doing now",
+  "subtitle": "A snapshot of what I'm focused on right now — inspired by nownownow.com.",
+  "updated": "October 2026",
+  "sections": [
+    {
+      "heading": "Building",
+      "items": [
+        "E-commerce system and online store",
+        "Building-management and smart-home automation system",
+        "This site — i18n, SEO, and small quality-of-life improvements"
+      ]
+    },
+    {
+      "heading": "Learning",
+      "items": [
+        "RAG pipelines and LLM tooling inside real applications",
+        "Computer vision with OpenCV — bridging image processing and ML",
+        "Deeper PyTorch workflows for tabular and vision tasks"
+      ]
+    },
+    {
+      "heading": "Writing",
+      "items": [
+        "A new paper on smart water-consumption control while dishwashing using computer vision",
+        "A short note on soft clustering"
+      ]
+    },
+    {
+      "heading": "Life",
+      "items": [
+        "Recently graduated B.Sc. Computer Science (University of Guilan)",
+        "Based in Iran — open to remote AI/ML and Python roles",
+        "Reading research papers on fuzzy clustering and retrieval-augmented generation",
+        "Studying German"
+      ]
+    }
+  ]
+}

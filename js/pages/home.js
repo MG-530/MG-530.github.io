@@ -1,4 +1,5 @@
-import { t, loadLocalizedData } from '../i18n.js';
+import { t, loadLocalizedData, getLang } from '../i18n.js';
+import { showToast, copyText } from '../toast.js';
 
 const SKILL_ICONS = {
   'Python': { icon: 'devicon-python-plain', colored: true },
@@ -28,6 +29,14 @@ const SKILL_ICONS = {
   'Full-Stack': { svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent)"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>' },
 };
 
+const SKILL_RATINGS = {
+  'Python': 95, 'Django': 90, 'DRF': 85, 'Flask': 70, 'PostgreSQL': 85,
+  'SQLite': 80, 'Docker': 70, 'Git': 90, 'Selenium': 85, 'JavaScript': 75,
+  'Machine Learning': 75, 'OpenCV': 70, 'TensorFlow': 65, 'PyTorch': 65,
+  'scikit-learn': 75, 'NumPy': 80, 'Pandas': 80, 'WordPress': 85,
+  'RPA': 85, 'Data Scraping': 85, 'Rust': 45, 'Arch Linux': 70,
+};
+
 function getSkillIcon(name) {
   const key = Object.keys(SKILL_ICONS).find(k => name.toLowerCase().includes(k.toLowerCase()));
   if (!key) {
@@ -55,6 +64,42 @@ function esc(s) {
   return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 }
 
+function radarSVG(skills) {
+  const size = 320;
+  const cx = size / 2, cy = size / 2, maxR = 110;
+  const n = skills.length;
+  const angle = (i) => (Math.PI * 2 * i) / n - Math.PI / 2;
+  const pt = (i, r) => [cx + r * Math.cos(angle(i)), cy + r * Math.sin(angle(i))];
+
+  let grid = '';
+  for (let ring = 1; ring <= 4; ring++) {
+    const r = (maxR * ring) / 4;
+    const pts = Array.from({ length: n }, (_, i) => pt(i, r).join(',')).join(' ');
+    grid += '<polygon points="' + pts + '" fill="none" stroke="var(--border)" stroke-width="1"/>';
+  }
+  let axes = '';
+  let labels = '';
+  skills.forEach((s, i) => {
+    const [x, y] = pt(i, maxR);
+    axes += '<line x1="' + cx + '" y1="' + cy + '" x2="' + x + '" y2="' + y + '" stroke="var(--border)" stroke-width="1"/>';
+    const [lx, ly] = pt(i, maxR + 24);
+    let anchor = 'middle';
+    if (lx > cx + 6) anchor = 'start';
+    if (lx < cx - 6) anchor = 'end';
+    labels += '<text x="' + lx + '" y="' + (ly + 4) + '" text-anchor="' + anchor + '" font-size="11" fill="var(--text-muted)" font-family="var(--font-mono)">' + esc(s.name) + '</text>';
+  });
+  const dataPts = skills.map((s, i) => pt(i, (maxR * s.level) / 100).join(',')).join(' ');
+  return '<svg viewBox="0 0 ' + size + ' ' + size + '" class="radar-svg" role="img" aria-label="Skills radar">' +
+    grid + axes +
+    '<polygon points="' + dataPts + '" fill="var(--accent)" fill-opacity="0.18" stroke="var(--accent)" stroke-width="2"/>' +
+    skills.map((s, i) => {
+      const [x, y] = pt(i, (maxR * s.level) / 100);
+      return '<circle cx="' + x + '" cy="' + y + '" r="3" fill="var(--accent)"/>';
+    }).join('') +
+    labels +
+  '</svg>';
+}
+
 export async function renderHome() {
   const [profile, projects, certs] = await Promise.all([
     loadLocalizedData('profile'),
@@ -74,6 +119,11 @@ export async function renderHome() {
 
   const skillIconCards = uniqueSkills.map(s => renderSkillIconCard(esc(s))).join('');
 
+  const radarSkills = Object.entries(SKILL_RATINGS)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 10)
+    .map(([name, level]) => ({ name, level }));
+
   const langItems = profile.skills.languages
     .map(
       (l) => '<div class="lang-item">' +
@@ -84,13 +134,19 @@ export async function renderHome() {
     .join('');
 
   const yearsExp = '5+';
+  const resumeFile = 'assets/resumes/resume.' + getLang() + '.pdf';
+  const heroName = getLang() === 'fa' ? profile.name + ' هستم' : profile.name;
 
   return '<div class="page">' +
     '<section class="hero">' +
       '<div class="hero-top fade-in">' +
         '<div class="hero-intro">' +
+          '<div class="hero-avatar-wrap">' +
+            '<img src="assets/avatar.jpg" alt="' + esc(profile.name) + '" class="hero-avatar" width="96" height="96" loading="eager">' +
+            '<span class="open-to-badge"><span class="otw-dot"></span>' + esc(t('home.openToWork')) + '</span>' +
+          '</div>' +
           '<p class="hero-greeting">' + esc(t('home.greeting')) + '</p>' +
-          '<h1 class="hero-name">' + esc(profile.name) + '</h1>' +
+          '<h1 class="hero-name">' + esc(heroName) + '</h1>' +
           '<p class="hero-title">' + esc(profile.title) + '</p>' +
           '<p class="hero-bio">' + esc(profile.bio) + '</p>' +
           '<p class="hero-open-to">' + esc(t('home.openToRoles')) + '</p>' +
@@ -103,15 +159,15 @@ export async function renderHome() {
               '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>' +
               'LinkedIn' +
             '</a>' +
-            '<a href="mailto:' + esc(profile.email) + '" rel="noopener noreferrer" class="btn btn-secondary">' +
-            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>' +
-              'Email' +
-            '</a>' +
+            '<button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="' + esc(profile.email) + '">' +
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>' +
+              esc(t('home.copyEmail')) +
+            '</button>' +
             '<a href="' + esc(profile.links.telegram) + '" rel="noopener noreferrer" class="btn btn-secondary">' +
             '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" clip-rule="evenodd" d="M23.1117 4.49449C23.4296 2.94472 21.9074 1.65683 20.4317 2.227L2.3425 9.21601C0.694517 9.85273 0.621087 12.1572 2.22518 12.8975L6.1645 14.7157L8.03849 21.2746C8.13583 21.6153 8.40618 21.8791 8.74917 21.968C9.09216 22.0568 9.45658 21.9576 9.70712 21.707L12.5938 18.8203L16.6375 21.8531C17.8113 22.7334 19.5019 22.0922 19.7967 20.6549L23.1117 4.49449ZM3.0633 11.0816L21.1525 4.0926L17.8375 20.2531L13.1 16.6999C12.7019 16.4013 12.1448 16.4409 11.7929 16.7928L10.5565 18.0292L10.928 15.9861L18.2071 8.70703C18.5614 8.35278 18.5988 7.79106 18.2947 7.39293C17.9906 6.99479 17.4389 6.88312 17.0039 7.13168L6.95124 12.876L3.0633 11.0816ZM8.17695 14.4791L8.78333 16.6015L9.01614 15.321C9.05253 15.1209 9.14908 14.9366 9.29291 14.7928L11.5128 12.573L8.17695 14.4791Z"/></svg>' +
               'Telegram' +
             '</a>' +
-              '<a href="' + esc(profile.resumeFile) + '" download class="btn btn-primary">' +
+              '<a href="' + esc(resumeFile) + '" download class="btn btn-primary">' +
               '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>' +
               esc(t('home.downloadResume')) +
             '</a>' +
@@ -157,6 +213,11 @@ export async function renderHome() {
       '<div class="detail-card fade-in">' +
         '<h3 class="skills-section-title">' + esc(t('home.technologies')) + '</h3>' +
         '<div class="skill-icon-grid">' + skillIconCards + '</div>' +
+      '</div>' +
+
+      '<div class="detail-card fade-in">' +
+        '<h3 class="detail-card-title">' + esc(t('home.skillsRadar')) + '</h3>' +
+        '<div class="radar-wrap">' + radarSVG(radarSkills) + '</div>' +
       '</div>' +
 
       '<div class="hero-details">' +
@@ -209,4 +270,14 @@ export async function renderHome() {
       '</div>' +
     '</section>' +
   '</div>';
+}
+
+export function initHomePage() {
+  const btn = document.getElementById('copy-email-btn');
+  if (!btn) return;
+  btn.addEventListener('click', async () => {
+    const email = btn.dataset.email;
+    const ok = await copyText(email);
+    showToast(ok ? t('toast.emailCopied') : t('toast.copyFailed'), ok ? 'success' : 'error');
+  });
 }
