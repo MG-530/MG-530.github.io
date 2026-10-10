@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "CS50's Einführung in Künstliche Intelligenz mit Python",
+    "issuer": "Harvard University",
+    "date": "2025",
+    "description": "Umfassender Kurs zu Suchalgorithmen, Wissensrepräsentation, Unsicherheit, Optimierung, maschinellem Lernen und Sprachverarbeitung mit Python.",
+    "image": "assets/certs/cs50ai.png",
+    "verifyUrl": "https://certificates.cs50.io/9fb9f4d8-51e1-44e9-8d0a-8df27fbc3449.pdf",
+    "tags": ["AI", "Python", "Machine Learning"]
+  },
+  {
+    "id": 2,
+    "title": "Full-Stack-Webentwicklung Megakurs: Von Anfänger bis Experte",
+    "issuer": "Udemy",
+    "date": "2025",
+    "description": "Webentwicklung von Grund auf meistern - Front-End, Back-End, Datenbanken und reale Projekte!",
+    "image": "assets/certs/UC-1a478ee3-1d1e-4783-81b0-ac4acda2c201.jpg",
+    "verifyUrl": "https://www.udemy.com/certificate/UC-1a478ee3-1d1e-4783-81b0-ac4acda2c201/",
+    "tags": ["Full Stack", "Web Development", "JavaScript", "Databases"]
+  },
+  {
+    "id": 3,
+    "title": "ICDL - Internationaler Computer-Führerschein",
+    "issuer": "Berufliche Bildung",
+    "date": "2019",
+    "description": "Internationale Zertifizierung für grundlegende Computerkenntnisse inkl. Textverarbeitung, Tabellenkalkulation, Präsentationen und Datenbankgrundlagen.",
+    "image": null,
+    "verifyUrl": null,
+    "tags": ["General IT", "Office", "Basics"]
+  }
+]

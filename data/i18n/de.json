@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Mohammad Ghoreishi | Python-Entwickler",
+    "description": "Seyed Mohammad Ghoreishi - Python-Entwickler, Full-Stack-Webentwickler, KI- & ML-Enthusiast"
+  },
+  "nav": {
+    "home": "Start",
+    "projects": "Projekte",
+    "certificates": "Zertifikate",
+    "experience": "Erfahrung"
+  },
+  "footer": {
+    "tagline": "Mit Sorgfalt erstellt. Angetrieben von Code."
+  },
+  "home": {
+    "greeting": "Hallo, ich bin",
+    "downloadResume": "Lebenslauf herunterladen",
+    "terminalTitle": "Terminal",
+    "terminalSkills": "Python, Django, ML, RPA",
+    "openTo": "Offen für neue Möglichkeiten",
+    "yearsExperience": "Jahre Erfahrung",
+    "projects": "Projekte",
+    "certifications": "Zertifizierungen",
+    "computerScience": "Informatik",
+    "degreeShort": "B.Sc.",
+    "technologies": "Technologien & Tools",
+    "programmingLanguages": "Programmiersprachen",
+    "education": "Ausbildung",
+    "contact": "Kontakt",
+    "emailWord": "E-Mail",
+    "gpa": "Note"
+  },
+  "projects": {
+    "title": "Projekte & Arbeiten",
+    "subtitle": "Eine Sammlung von Projekten, die ich erstellt und an denen ich mitgewirkt habe.",
+    "filterAll": "Alle",
+    "filterPublic": "Öffentlich",
+    "filterPrivate": "Privat",
+    "filterBySkill": "Nach Skill filtern",
+    "searchSkills": "Skills suchen...",
+    "noSkills": "Keine Skills gefunden",
+    "viewDetails": "Details ansehen",
+    "sourceCode": "Quellcode",
+    "liveSite": "Live-Seite"
+  },
+  "certs": {
+    "title": "Zertifikate",
+    "subtitle": "Berufliche Zertifizierungen und abgeschlossene Kurse.",
+    "viewCertificate": "Zertifikat ansehen",
+    "verify": "Zertifikat prüfen",
+    "issuer": "Anbieter",
+    "date": "Datum"
+  },
+  "exp": {
+    "title": "Erfahrung",
+    "subtitle": "Mein beruflicher Werdegang und Karriere-Highlights.",
+    "keyAchievements": "Wichtigste Erfolge"
+  },
+  "status": {
+    "Completed": "Abgeschlossen",
+    "In Progress": "Laufend"
+  },
+  "visibility": {
+    "public": "Öffentlich",
+    "private": "Privat"
+  },
+  "level": {
+    "Advanced": "Fortgeschritten",
+    "Intermediate": "Mittelstufe",
+    "Basic": "Grundlagen"
+  }
+}

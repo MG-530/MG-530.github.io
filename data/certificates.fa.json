@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "مقدمه هوش مصنوعی با پایتون CS50",
+    "issuer": "دانشگاه هاروارد",
+    "date": "2025",
+    "description": "دوره جامع شامل الگوریتم‌های جستجو، بازنمایی دانش، عدم قطعیت، بهینه‌سازی، یادگیری ماشین و پردازش زبان طبیعی با پایتون.",
+    "image": "assets/certs/cs50ai.png",
+    "verifyUrl": "https://certificates.cs50.io/9fb9f4d8-51e1-44e9-8d0a-8df27fbc3449.pdf",
+    "tags": ["AI", "Python", "Machine Learning"]
+  },
+  {
+    "id": 2,
+    "title": "دوره جامع توسعه وب فول‌استک: از مبتدی تا متخصص",
+    "issuer": "یودمی",
+    "date": "2025",
+    "description": "یادگیری کامل توسعه وب از صفر - فرانت‌اند، بک‌اند، پایگاه‌های داده و پروژه‌های واقعی!",
+    "image": "assets/certs/UC-1a478ee3-1d1e-4783-81b0-ac4acda2c201.jpg",
+    "verifyUrl": "https://www.udemy.com/certificate/UC-1a478ee3-1d1e-4783-81b0-ac4acda2c201/",
+    "tags": ["Full Stack", "Web Development", "JavaScript", "Databases"]
+  },
+  {
+    "id": 3,
+    "title": "ICDL - گواهینامه بین‌المللی کاربری کامپیوتر",
+    "issuer": "سازمان آموزش فنی و حرفه‌ای",
+    "date": "2019",
+    "description": "گواهینامه بین‌المللی شامل مهارت‌های ضروری کامپیوتر مانند واژه‌پرداز، صفحات گسترده، ارائه و مبانی پایگاه داده.",
+    "image": null,
+    "verifyUrl": null,
+    "tags": ["General IT", "Office", "Basics"]
+  }
+]

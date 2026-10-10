@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "محمد قریشی | توسعه‌دهنده پایتون",
+    "description": "سید محمد قریشی - توسعه‌دهنده پایتون، توسعه‌دهنده فول‌استک وب، علاقه‌مند به هوش مصنوعی و یادگیری ماشین"
+  },
+  "nav": {
+    "home": "خانه",
+    "projects": "پروژه‌ها",
+    "certificates": "گواهینامه‌ها",
+    "experience": "سوابق کاری"
+  },
+  "footer": {
+    "tagline": "با دقت ساخته شده. نیرو گرفته از کد."
+  },
+  "home": {
+    "greeting": "سلام، من هستم",
+    "downloadResume": "دانلود رزومه",
+    "terminalTitle": "ترمینال",
+    "terminalSkills": "پایتون، جنگو، یادگیری ماشین، RPA",
+    "openTo": "آماده فرصت‌های جدید",
+    "yearsExperience": "سال تجربه",
+    "projects": "پروژه‌ها",
+    "certifications": "گواهینامه‌ها",
+    "computerScience": "علوم کامپیوتر",
+    "degreeShort": "کارشناسی",
+    "technologies": "فناوری‌ها و ابزارها",
+    "programmingLanguages": "زبان‌های برنامه‌نویسی",
+    "education": "تحصیلات",
+    "contact": "تماس",
+    "emailWord": "ایمیل",
+    "gpa": "معدل"
+  },
+  "projects": {
+    "title": "پروژه‌ها و نمونه‌کارها",
+    "subtitle": "مجموعه‌ای از پروژه‌هایی که ساخته‌ام و در آن‌ها مشارکت داشته‌ام.",
+    "filterAll": "همه",
+    "filterPublic": "عمومی",
+    "filterPrivate": "خصوصی",
+    "filterBySkill": "فیلتر بر اساس مهارت",
+    "searchSkills": "جستجوی مهارت‌ها...",
+    "noSkills": "مهارتی یافت نشد",
+    "viewDetails": "مشاهده جزئیات",
+    "sourceCode": "سورس‌کد",
+    "liveSite": "مشاهده سایت"
+  },
+  "certs": {
+    "title": "گواهینامه‌ها",
+    "subtitle": "گواهینامه‌های حرفه‌ای و دوره‌هایی که گذرانده‌ام.",
+    "viewCertificate": "مشاهده گواهینامه",
+    "verify": "تأیید گواهینامه",
+    "issuer": "صادرکننده",
+    "date": "تاریخ"
+  },
+  "exp": {
+    "title": "سوابق کاری",
+    "subtitle": "مسیر حرفه‌ای و نکات برجسته کاری من.",
+    "keyAchievements": "دستاوردهای کلیدی"
+  },
+  "status": {
+    "Completed": "تکمیل‌شده",
+    "In Progress": "در حال انجام"
+  },
+  "visibility": {
+    "public": "عمومی",
+    "private": "خصوصی"
+  },
+  "level": {
+    "Advanced": "پیشرفته",
+    "Intermediate": "متوسط",
+    "Basic": "مقدماتی"
+  }
+}

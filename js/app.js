@@ -4,6 +4,7 @@ import { renderCertificates, initCertificatesPage } from './pages/certificates.j
 import { renderExperience } from './pages/experience.js';
 
 import { initTheme } from './theme.js';
+import { initI18n, setLang, getLang, onLangChange, applyStaticTranslations } from './i18n.js';
 
 const app = document.getElementById('app');
 
@@ -93,6 +94,59 @@ window.addEventListener('scroll', () => {
   }
 });
 
+function initLangSwitcher() {
+  const btn = document.getElementById('lang-btn');
+  const dropdown = document.getElementById('lang-dropdown');
+  if (!btn || !dropdown) return;
+
+  const syncActive = () => {
+    const current = getLang();
+    dropdown.querySelectorAll('.lang-option').forEach(o => {
+      o.classList.toggle('active', o.dataset.lang === current);
+    });
+    btn.setAttribute('aria-expanded', dropdown.classList.contains('open') ? 'true' : 'false');
+  };
+  syncActive();
+
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    dropdown.classList.toggle('open');
+    btn.classList.toggle('open');
+    syncActive();
+  });
+
+  dropdown.querySelectorAll('.lang-option').forEach(opt => {
+    opt.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      const lang = opt.dataset.lang;
+      dropdown.classList.remove('open');
+      btn.classList.remove('open');
+      if (lang !== getLang()) {
+        const modal = document.querySelector('.modal-overlay');
+        if (modal) modal.remove();
+        document.body.classList.remove('modal-open');
+        await setLang(lang);
+      }
+      syncActive();
+    });
+  });
+
+  document.addEventListener('click', () => {
+    dropdown.classList.remove('open');
+    btn.classList.remove('open');
+    btn.setAttribute('aria-expanded', 'false');
+  });
+
+  onLangChange(() => {
+    syncActive();
+    applyStaticTranslations();
+    router();
+  });
+}
+
 initTheme();
+initI18n().then(() => {
+  initLangSwitcher();
+  router();
+});
 window.addEventListener('hashchange', router);
-window.addEventListener('DOMContentLoaded', router);

@@ -1,0 +1,31 @@
+{
+  "name": "Seyed Mohammad Ghoreishi",
+  "title": "Python-Entwickler",
+  "bio": "Full-Stack-Entwickler mit Schwerpunkt auf Python und Django, mit praktischer Erfahrung in der Entwicklung von Softwarelösungen, Prozessautomatisierung (RPA) und Data Scraping. Begeistert davon, KI- und Machine-Learning-Techniken in Webanwendungen zu integrieren, um intelligente und datengetriebene Produkte zu entwickeln.",
+  "email": "mohammad.ghoreishi530@gmail.com",
+  "phone": "+98 903 315 8258",
+  "location": "Iran",
+  "links": {
+    "linkedin": "https://linkedin.com/in/mg530",
+    "github": "https://github.com/MG-530",
+    "telegram": "https://t.me/mg530"
+  },
+  "resumeFile": "assets/resume.pdf",
+  "skills": {
+    "core": ["Python (Advanced)", "Robotic Process Automation (RPA)", "Machine Learning (ML)", "Data Scraping", "API Development (REST)", "Full-Stack Web Development"],
+    "frameworks": ["Django", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV"],
+    "databases": ["PostgreSQL", "SQLite", "Docker", "Git", "Selenium", "Arch Linux"],
+    "languages": [
+      { "name": "Python", "level": "Advanced" },
+      { "name": "JavaScript", "level": "Intermediate" },
+      { "name": "Rust", "level": "Basic" }
+    ]
+  },
+  "education": {
+    "degree": "Bachelor of Science: Informatik",
+    "university": "Universität Guilan, Iran",
+    "period": "Oktober 2022 - Februar 2026",
+    "gpa": "16.24 / 20",
+    "coursework": ["Datenstrukturen", "Algorithmen", "Softwaretechnik", "Datenbanksysteme", "Künstliche Intelligenz", "Maschinelles Lernen"]
+  }
+}

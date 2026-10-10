@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "title": "Mohammad Ghoreishi | Python Developer",
+    "description": "Seyed Mohammad Ghoreishi - Python Developer, Full-Stack Web Developer, AI & ML Enthusiast"
+  },
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "certificates": "Certificates",
+    "experience": "Experience"
+  },
+  "footer": {
+    "tagline": "Built with care. Powered by code."
+  },
+  "home": {
+    "greeting": "Hello, I'm",
+    "downloadResume": "Download Resume",
+    "terminalTitle": "terminal",
+    "terminalSkills": "Python, Django, ML, RPA",
+    "openTo": "Open to opportunities",
+    "yearsExperience": "Years Experience",
+    "projects": "Projects",
+    "certifications": "Certifications",
+    "computerScience": "Computer Science",
+    "degreeShort": "B.Sc.",
+    "technologies": "Technologies & Tools",
+    "programmingLanguages": "Programming Languages",
+    "education": "Education",
+    "contact": "Contact",
+    "emailWord": "email",
+    "gpa": "GPA"
+  },
+  "projects": {
+    "title": "Projects & Work",
+    "subtitle": "A collection of projects I've built and contributed to.",
+    "filterAll": "All",
+    "filterPublic": "Public",
+    "filterPrivate": "Private",
+    "filterBySkill": "Filter by Skill",
+    "searchSkills": "Search skills...",
+    "noSkills": "No skills found",
+    "viewDetails": "View Details",
+    "sourceCode": "Source Code",
+    "liveSite": "Live Site"
+  },
+  "certs": {
+    "title": "Certificates",
+    "subtitle": "Professional certifications and courses I've completed.",
+    "viewCertificate": "View Certificate",
+    "verify": "Verify Certificate",
+    "issuer": "Issuer",
+    "date": "Date"
+  },
+  "exp": {
+    "title": "Experience",
+    "subtitle": "My professional journey and career highlights.",
+    "keyAchievements": "Key Achievements"
+  },
+  "status": {
+    "Completed": "Completed",
+    "In Progress": "In Progress"
+  },
+  "visibility": {
+    "public": "Public",
+    "private": "Private"
+  },
+  "level": {
+    "Advanced": "Advanced",
+    "Intermediate": "Intermediate",
+    "Basic": "Basic"
+  }
+}

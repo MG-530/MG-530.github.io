@@ -1,3 +1,5 @@
+import { t, loadLocalizedData } from '../i18n.js';
+
 let projectsData = [];
 
 const SKILL_TAG_COLORS = [
@@ -29,7 +31,8 @@ function getTagHtml(tag) {
     let cls = 'tag-status-progress';
     if (label.includes('completed') || label.includes('done')) cls = 'tag-status-completed';
     else if (label.includes('review') || label.includes('pending')) cls = 'tag-status-review';
-    return '<span class="tag ' + cls + '">' + tag.label + '</span>';
+    const display = t('status.' + tag.label);
+    return '<span class="tag ' + cls + '">' + display + '</span>';
   }
   const c = getSkillColor(tag.label);
   return '<span class="tag" style="color:' + c.color + ';background:' + c.bg + ';border:1px solid ' + c.border + '">' + tag.label + '</span>';
@@ -39,23 +42,24 @@ function getVisibilityTag(visibility) {
   if (visibility === 'private') {
     return '<span class="tag tag-visibility-private">' +
       '<svg class="visibility-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>' +
-      ' Private</span>';
+      ' ' + t('visibility.private') + '</span>';
   }
   return '<span class="tag tag-visibility-public">' +
     '<svg class="visibility-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>' +
-    ' Public</span>';
+    ' ' + t('visibility.public') + '</span>';
 }
 
 function renderProjectCard(project, index) {
   const tags = project.tags.map(tag => getTagHtml(tag)).join('');
   const visTag = getVisibilityTag(project.visibility || 'public');
+  const viewDetails = t('projects.viewDetails');
 
   const thumbnailHtml = project.thumbnail
     ? '<div class="project-thumbnail">' +
-        '<img src="' + project.thumbnail + '" alt="' + project.name + '" crossorigin="anonymous" onerror="this.parentElement.innerHTML=\'<div class=\\\'project-thumbnail-placeholder\\\'><svg viewBox=\\\'0 0 24 24\\\' fill=\\\'none\\\' stroke=\\\'currentColor\\\' stroke-width=\\\'2\\\' stroke-linecap=\\\'round\\\' stroke-linejoin=\\\'round\\\'><rect x=\\\'3\\\' y=\\\'3\\\' width=\\\'18\\\' height=\\\'18\\\' rx=\\\'2\\\'/><circle cx=\\\'8.5\\\' cy=\\\'8.5\\\' r=\\\'1.5\\\'/><path d=\\\'M21 15l-5-5L5 21\\\'/></svg></div><div class=\\\'project-thumbnail-overlay\\\'><svg viewBox=\\\'0 0 24 24\\\' fill=\\\'none\\\' stroke=\\\'currentColor\\\' stroke-width=\\\'2\\\' stroke-linecap=\\\'round\\\' stroke-linejoin=\\\'round\\\'><circle cx=\\\'11\\\' cy=\\\'11\\\' r=\\\'8\\\'/><path d=\\\'m21 21-4.3-4.3\\\'/></svg><span>View Details</span></div>\'">' +
+        '<img src="' + project.thumbnail + '" alt="' + project.name + '" crossorigin="anonymous" onerror="this.parentElement.innerHTML=\'<div class=\\\'project-thumbnail-placeholder\\\'><svg viewBox=\\\'0 0 24 24\\\' fill=\\\'none\\\' stroke=\\\'currentColor\\\' stroke-width=\\\'2\\\' stroke-linecap=\\\'round\\\' stroke-linejoin=\\\'round\\\'><rect x=\\\'3\\\' y=\\\'3\\\' width=\\\'18\\\' height=\\\'18\\\' rx=\\\'2\\\'/><circle cx=\\\'8.5\\\' cy=\\\'8.5\\\' r=\\\'1.5\\\'/><path d=\\\'M21 15l-5-5L5 21\\\'/></svg></div><div class=\\\'project-thumbnail-overlay\\\'><svg viewBox=\\\'0 0 24 24\\\' fill=\\\'none\\\' stroke=\\\'currentColor\\\' stroke-width=\\\'2\\\' stroke-linecap=\\\'round\\\' stroke-linejoin=\\\'round\\\'><circle cx=\\\'11\\\' cy=\\\'11\\\' r=\\\'8\\\'/><path d=\\\'m21 21-4.3-4.3\\\'/></svg><span>' + viewDetails + '</span></div>\'">' +
         '<div class="project-thumbnail-overlay">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>' +
-          '<span>View Details</span>' +
+          '<span>' + viewDetails + '</span>' +
         '</div>' +
       '</div>'
     : '<div class="project-thumbnail">' +
@@ -64,11 +68,11 @@ function renderProjectCard(project, index) {
         '</div>' +
         '<div class="project-thumbnail-overlay">' +
           '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>' +
-          '<span>View Details</span>' +
+          '<span>' + viewDetails + '</span>' +
         '</div>' +
       '</div>';
 
-  return '<article class="project-card fade-in" data-project-id="' + project.id + '" data-tags="' + project.tags.map(t => t.label).join(',') + '" data-visibility="' + (project.visibility || 'public') + '">' +
+  return '<article class="project-card fade-in" data-project-id="' + project.id + '" data-tags="' + project.tags.map(tg => tg.label).join(',') + '" data-visibility="' + (project.visibility || 'public') + '">' +
     thumbnailHtml +
     '<div class="project-body">' +
       '<div class="project-header">' +
@@ -88,8 +92,8 @@ function renderProjectCard(project, index) {
 function getUniqueSkillTags(projects) {
   const skillTags = new Set();
   projects.forEach(p => {
-    p.tags.forEach(t => {
-      if (t.type === 'skill') skillTags.add(t.label);
+    p.tags.forEach(tg => {
+      if (tg.type === 'skill') skillTags.add(tg.label);
     });
   });
   return [...skillTags].sort();
@@ -98,8 +102,8 @@ function getUniqueSkillTags(projects) {
 function getUniqueStatusTags(projects) {
   const statusTags = new Set();
   projects.forEach(p => {
-    p.tags.forEach(t => {
-      if (t.type === 'status') statusTags.add(t.label);
+    p.tags.forEach(tg => {
+      if (tg.type === 'status') statusTags.add(tg.label);
     });
   });
   return [...statusTags];
@@ -109,12 +113,12 @@ function renderFilterBar(projects) {
   const statuses = getUniqueStatusTags(projects);
   const skills = getUniqueSkillTags(projects);
 
-  const allChip = '<button class="filter-chip active" data-filter="all">All</button>';
-  const publicChip = '<button class="filter-chip" data-filter="public" data-filter-type="visibility">Public</button>';
-  const privateChip = '<button class="filter-chip" data-filter="private" data-filter-type="visibility">Private</button>';
+  const allChip = '<button class="filter-chip active" data-filter="all">' + t('projects.filterAll') + '</button>';
+  const publicChip = '<button class="filter-chip" data-filter="public" data-filter-type="visibility">' + t('projects.filterPublic') + '</button>';
+  const privateChip = '<button class="filter-chip" data-filter="private" data-filter-type="visibility">' + t('projects.filterPrivate') + '</button>';
 
   const statusChips = statuses.map(s =>
-    '<button class="filter-chip" data-filter="' + s + '" data-filter-type="status">' + s + '</button>'
+    '<button class="filter-chip" data-filter="' + s + '" data-filter-type="status">' + t('status.' + s) + '</button>'
   ).join('');
 
   const skillOptions = skills.map(s => {
@@ -128,11 +132,11 @@ function renderFilterBar(projects) {
   const selectDropdown =
     '<div class="filter-select-wrapper">' +
       '<button class="filter-select-btn" id="skill-select-btn">' +
-        '<span id="skill-select-label">Filter by Skill</span>' +
+        '<span id="skill-select-label">' + t('projects.filterBySkill') + '</span>' +
         '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>' +
       '</button>' +
       '<div class="filter-select-dropdown" id="skill-select-dropdown">' +
-        '<input type="text" class="filter-select-search" id="skill-search" placeholder="Search skills..." autocomplete="off">' +
+        '<input type="text" class="filter-select-search" id="skill-search" placeholder="' + t('projects.searchSkills') + '" autocomplete="off">' +
         '<div class="filter-select-options" id="skill-options">' + skillOptions + '</div>' +
       '</div>' +
     '</div>';
@@ -187,10 +191,10 @@ function openModal(project) {
 
   const links = [];
   if (project.links.github) {
-    links.push('<a href="' + project.links.github + '" target="_blank" rel="noopener noreferrer" class="modal-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>Source Code</a>');
+    links.push('<a href="' + project.links.github + '" target="_blank" rel="noopener noreferrer" class="modal-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>' + t('projects.sourceCode') + '</a>');
   }
   if (project.links.live) {
-    links.push('<a href="' + project.links.live + '" target="_blank" rel="noopener noreferrer" class="modal-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>Live Site</a>');
+    links.push('<a href="' + project.links.live + '" target="_blank" rel="noopener noreferrer" class="modal-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>' + t('projects.liveSite') + '</a>');
   }
   const linksHtml = links.length ? '<div class="modal-links">' + links.join('') + '</div>' : '';
 
@@ -278,16 +282,15 @@ function openModal(project) {
 }
 
 export async function renderProjects() {
-  const res = await fetch('data/projects.json');
-  projectsData = await res.json();
+  projectsData = await loadLocalizedData('projects');
 
   const filterBar = renderFilterBar(projectsData);
   const cards = projectsData.map((p, i) => renderProjectCard(p, i)).join('');
 
   return '<div class="page">' +
     '<div class="section-header fade-in">' +
-      '<h2 class="section-title">Projects & Work</h2>' +
-      '<p class="section-subtitle">A collection of projects I\'ve built and contributed to.</p>' +
+      '<h2 class="section-title">' + t('projects.title') + '</h2>' +
+      '<p class="section-subtitle">' + t('projects.subtitle') + '</p>' +
       '<div class="section-line"></div>' +
     '</div>' +
     filterBar +
@@ -340,7 +343,7 @@ export function initProjectsPage() {
       filterChips.forEach(c => c.classList.remove('active'));
       chip.classList.add('active');
       currentSkillFilter = null;
-      selectLabel.textContent = 'Filter by Skill';
+      selectLabel.textContent = t('projects.filterBySkill');
       selectBtn.classList.remove('active');
       document.querySelectorAll('.filter-select-option').forEach(o => o.classList.remove('selected'));
       const filter = chip.dataset.filter;
@@ -388,7 +391,7 @@ export function initProjectsPage() {
       if (!emptyEl) {
         const empty = document.createElement('div');
         empty.className = 'filter-select-empty';
-        empty.textContent = 'No skills found';
+        empty.textContent = t('projects.noSkills');
         optionsContainer.appendChild(empty);
       }
     } else if (emptyEl) {
@@ -404,7 +407,7 @@ export function initProjectsPage() {
       const skill = option.dataset.skill;
       if (currentSkillFilter === skill) {
         currentSkillFilter = null;
-        selectLabel.textContent = 'Filter by Skill';
+        selectLabel.textContent = t('projects.filterBySkill');
         selectBtn.classList.remove('active');
         option.classList.remove('selected');
         filterChips.forEach(c => c.classList.remove('active'));

@@ -1,0 +1,31 @@
+{
+  "name": "سید محمد قریشی",
+  "title": "توسعه‌دهنده پایتون",
+  "bio": "توسعه‌دهنده فول‌استک با تمرکز بر پایتون و جنگو، با تجربه عملی در توسعه راهکارهای نرم‌افزاری، اتوماسیون فرآیندها (RPA) و استخراج داده. علاقه‌مند به ترکیب تکنیک‌های هوش مصنوعی و یادگیری ماشین در اپلیکیشن‌های وب برای ساخت محصولات هوشمند و داده‌محور.",
+  "email": "mohammad.ghoreishi530@gmail.com",
+  "phone": "+98 903 315 8258",
+  "location": "ایران",
+  "links": {
+    "linkedin": "https://linkedin.com/in/mg530",
+    "github": "https://github.com/MG-530",
+    "telegram": "https://t.me/mg530"
+  },
+  "resumeFile": "assets/resume.pdf",
+  "skills": {
+    "core": ["Python (Advanced)", "Robotic Process Automation (RPA)", "Machine Learning (ML)", "Data Scraping", "API Development (REST)", "Full-Stack Web Development"],
+    "frameworks": ["Django", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV"],
+    "databases": ["PostgreSQL", "SQLite", "Docker", "Git", "Selenium", "Arch Linux"],
+    "languages": [
+      { "name": "Python", "level": "Advanced" },
+      { "name": "JavaScript", "level": "Intermediate" },
+      { "name": "Rust", "level": "Basic" }
+    ]
+  },
+  "education": {
+    "degree": "کارشناسی علوم کامپیوتر",
+    "university": "دانشگاه گیلان، ایران",
+    "period": "مهر ۱۴۰۱ - بهمن ۱۴۰۴",
+    "gpa": "16.24 از 20",
+    "coursework": ["ساختمان داده", "الگوریتم‌ها", "مهندسی نرم‌افزار", "سیستم‌های پایگاه داده", "هوش مصنوعی", "یادگیری ماشین"]
+  }
+}

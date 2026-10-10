@@ -1,0 +1,244 @@
+[
+  {
+    "id": 1,
+    "name": "Soft Clustering Python Library",
+    "client": "Open-Source-Beitrag",
+    "period": "2024",
+    "description": "Mitarbeit an einer Bibliothek, die über 40 wichtige Soft-Clustering-Algorithmen aus wissenschaftlichen Arbeiten implementiert.",
+    "thumbnail": "assets/projects/clustering-thumb.png",
+    "gallery": [],
+    "visibility": "public",
+    "links": {
+      "live": null,
+      "github": "https://github.com/soft-clustering/soft-clustering"
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "Python", "type": "skill" },
+      { "label": "NumPy", "type": "skill" },
+      { "label": "scikit-learn", "type": "skill" },
+      { "label": "Open Source", "type": "skill" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Foodio",
+    "client": "Persönlich / Öffentlich",
+    "period": "November 2025 - Heute",
+    "description": "Foodio ist eine Flutter-basierte Web-Automatisierungsplattform zur Automatisierung der Essensreservierung für alle Nutzer iranischer Universitäten mit dem Samad-System. Sie ersetzt manuelle Reservierungen und vereinfacht Abläufe campusübergreifend.",
+    "thumbnail": "assets/projects/foodio-thumb.png",
+    "gallery": [
+      "assets/projects/foodio1.jpg",
+      "assets/projects/foodio2.jpg",
+      "assets/projects/foodio3.jpg",
+      "assets/projects/foodio4.jpg"
+    ],
+    "visibility": "public",
+    "links": {
+      "live": null,
+      "github": "https://github.com/hesamzs/Foodio"
+    },
+    "tags": [
+      { "label": "In Progress", "type": "status" },
+      { "label": "Flutter", "type": "skill" },
+      { "label": "Web Automation", "type": "skill" },
+      { "label": "Python", "type": "skill" },
+      { "label": "Open Source", "type": "skill" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Sales & Banking Data Reconciliation System",
+    "client": "Azarpajooh",
+    "period": "Juni 2025 - Heute",
+    "description": "Ein webbasiertes System zur Integration, Analyse und Abstimmung von Verkaufs- und Bankdaten, das 100 % der manuellen Dateneingabe eliminiert und operative Fehler um 20 % reduziert.",
+    "thumbnail": "assets/projects/reconciliation-thumb.png",
+    "gallery": [
+      "assets/projects/reconciliation1.png",
+      "assets/projects/reconciliation2.png",
+      "assets/projects/reconciliation3.png",
+      "assets/projects/reconciliation4.png"
+    ],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      { "label": "In Progress", "type": "status" },
+      { "label": "Python", "type": "skill" },
+      { "label": "Django", "type": "skill" },
+      { "label": "PostgreSQL", "type": "skill" },
+      { "label": "REST API", "type": "skill" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "UniSchedule Planner (Frontend)",
+    "client": "Universitätsprojekt",
+    "period": "Oktober 2025 - Dezember 2025",
+    "description": "Eine reine Frontend-Oberfläche zur Verwaltung der Kurswahl an der Universität, gebaut mit React. Das System hilft bei der Organisation von Stundenplänen unter Berücksichtigung von Dozentennamen, Kursdefinitionen, Kurstypen und Konflikten. Fokus auf intuitiver UI zur Simulation und Planung von Belegungsszenarien ohne Backend-Anbindung.",
+    "thumbnail": "assets/projects/unischedule-thumb.png",
+    "gallery": [
+      "assets/projects/unischedule1.png",
+      "assets/projects/unischedule2.png",
+      "assets/projects/unischedule3.png",
+      "assets/projects/unischedule4.png",
+      "assets/projects/unischedule5.png",
+      "assets/projects/unischedule6.png",
+      "assets/projects/unischedule7.png",
+      "assets/projects/unischedule8.png"
+    ],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "React", "type": "skill" },
+      { "label": "Frontend", "type": "skill" },
+      { "label": "UI Design", "type": "skill" },
+      { "label": "University", "type": "skill" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "VoltOptima (Intelligentes Energiemanagement- und Optimierungssystem)",
+    "client": "Privates Unternehmen",
+    "period": "Dezember 2024 - Februar 2025",
+    "description": "Entwicklung einer automatisierungsgetriebenen Plattform zum Energiemanagement für eine private Organisation, mit Anbindung an ein externes Versorgungssystem zur sicheren Authentifizierung, zum periodischen Download von Stromrechnungs-PDFs und zur Extraktion strukturierter Verbrauchsdaten. Eigene Datenpipelines, PDF-Parsing, Caching und Session-Management zur Automatisierung von Reports. Analysemodelle zur Berechnung optimaler Verbrauchskennzahlen, Kostenoptimierung und Effizienzempfehlungen, die manuellen Aufwand deutlich reduzieren und Entscheidungen verbessern.",
+    "thumbnail": "assets/projects/energy-thumb.png",
+    "gallery": [
+      "assets/projects/energy1.png",
+      "assets/projects/energy2.png",
+      "assets/projects/energy3.png",
+      "assets/projects/energy4.png"
+    ],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "Python", "type": "skill" },
+      { "label": "Web Scraping", "type": "skill" },
+      { "label": "Automation", "type": "skill" },
+      { "label": "PDF Processing", "type": "skill" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Sojabohnen-Bildklassifizierung",
+    "client": "Universitätsprojekt",
+    "period": "2024",
+    "description": "Implementierung klassischer Bildverarbeitungsalgorithmen und Machine-Learning-Techniken zur automatisierten Klassifizierung und Kategorisierung von Sojabohnen.",
+    "thumbnail": null,
+    "gallery": [],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "Python", "type": "skill" },
+      { "label": "OpenCV", "type": "skill" },
+      { "label": "scikit-learn", "type": "skill" }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Datenpipeline für Bildungsinhalte",
+    "client": "eltshop.ir",
+    "period": "Februar 2025 - November 2025",
+    "description": "Eine Datenpipeline zum Scrapen und Normalisieren von Bildungsinhalten aus verschiedenen Online-Quellen, die die Datenzugriffszeit um 70 % reduziert und das verarbeitete Datenvolumen verdreifacht hat. Inklusive KI-Modulen zur automatischen Metadaten-Generierung.",
+    "thumbnail": "assets/projects/data-pipeline-thumb.png",
+    "gallery": [],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "Python", "type": "skill" },
+      { "label": "Data Scraping", "type": "skill" },
+      { "label": "Selenium", "type": "skill" },
+      { "label": "AI/ML", "type": "skill" }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Yudbuy",
+    "client": "yudbuy.com",
+    "period": "Juni 2022 – August 2022",
+    "description": "Gestaltung und Umsetzung von Seiten für einen WordPress-Onlineshop mit Elementor, mit Fokus auf Layout, UX und responsives Design. Die Seite ist nicht mehr live; alle Inhalte, Marken und Rechte verbleiben beim Kunden.",
+    "thumbnail": "assets/projects/yudbuy-thumb.jpg",
+    "gallery": ["assets/projects/yudbuy1.png"],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "WordPress", "type": "skill" },
+      { "label": "Elementor", "type": "skill" },
+      { "label": "E-commerce", "type": "skill" },
+      { "label": "Web Design", "type": "skill" }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Akademisches Kursverwaltungssystem",
+    "client": "Arsham",
+    "period": "April 2022 - Juni 2022",
+    "description": "Entwicklung eines privaten webbasierten Systems zur Verwaltung und Bewertung akademischer Kurse. Die Plattform umfasste Anwesenheitserfassung, Abgabe von Übungen, Q&A, Benotung und umfassende Studierendenverwaltung. Fokus auf intuitive UX/UI, gebaut mit Django.",
+    "thumbnail": "assets/projects/class-management-thumb.png",
+    "gallery": [
+      "assets/projects/class-management1.jpg",
+      "assets/projects/class-management2.jpg",
+      "assets/projects/class-management3.jpg",
+      "assets/projects/class-management4.jpg",
+      "assets/projects/class-management5.jpg",
+      "assets/projects/class-management6.jpg"
+    ],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "Python", "type": "skill" },
+      { "label": "Django", "type": "skill" },
+      { "label": "UX/UI", "type": "skill" },
+      { "label": "Web App", "type": "skill" },
+      { "label": "Education", "type": "skill" }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Mahyar E-Commerce-Website",
+    "client": "Mahyar Co.",
+    "period": "Juni 2021 – August 2021",
+    "description": "Gestaltung und Umsetzung einer kompletten E-Commerce-Website mit WordPress und Elementor, inklusive aller Kernseiten wie Startseite, Produktlisten und Produktdetailseiten. Fokus auf Layoutstruktur, responsives Design und konsistente UX. Hinweis: Die aktuelle Live-Website unterscheidet sich vom ursprünglichen Design.",
+    "thumbnail": "assets/projects/mahyar-thumb.png",
+    "gallery": ["assets/projects/mahyar1.png"],
+    "visibility": "public",
+    "links": {
+      "live": "https://mahyarco.com",
+      "github": null
+    },
+    "tags": [
+      { "label": "Completed", "type": "status" },
+      { "label": "WordPress", "type": "skill" },
+      { "label": "Elementor", "type": "skill" },
+      { "label": "E-commerce", "type": "skill" },
+      { "label": "Web Design", "type": "skill" },
+      { "label": "UI/UX", "type": "skill" }
+    ]
+  }
+]

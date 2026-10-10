@@ -1,3 +1,5 @@
+import { t, loadLocalizedData } from '../i18n.js';
+
 function renderExpCard(exp, index) {
   const highlights = exp.highlights
     .map(h => '<div class="exp-page-highlight">' + h + '</div>')
@@ -31,7 +33,7 @@ function renderExpCard(exp, index) {
     '</div>' +
     '<p class="exp-page-description">' + exp.description + '</p>' +
     '<div class="exp-page-highlights">' +
-      '<div class="exp-page-highlights-title">Key Achievements</div>' +
+      '<div class="exp-page-highlights-title">' + t('exp.keyAchievements') + '</div>' +
       highlights +
     '</div>' +
     '<div class="exp-page-skills">' + skills + '</div>' +
@@ -39,15 +41,14 @@ function renderExpCard(exp, index) {
 }
 
 export async function renderExperience() {
-  const res = await fetch('data/experience.json');
-  const experiences = await res.json();
+  const experiences = await loadLocalizedData('experience');
 
   const cards = experiences.map((e, i) => renderExpCard(e, i)).join('');
 
   return '<div class="page">' +
     '<div class="section-header fade-in">' +
-      '<h2 class="section-title">Experience</h2>' +
-      '<p class="section-subtitle">My professional journey and career highlights.</p>' +
+      '<h2 class="section-title">' + t('exp.title') + '</h2>' +
+      '<p class="section-subtitle">' + t('exp.subtitle') + '</p>' +
       '<div class="section-line"></div>' +
     '</div>' +
     '<div class="exp-page-list">' + cards + '</div>' +

@@ -1,3 +1,5 @@
+import { t, loadLocalizedData } from '../i18n.js';
+
 let certificatesData = [];
 const TAG_COLORS = [
   { color: '#3b82f6', bg: 'rgba(59, 130, 246, 0.1)', border: 'rgba(59, 130, 246, 0.25)' },
@@ -45,12 +47,12 @@ function openCertModal(cert) {
   if (existingModal) existingModal.remove();
   const prevFocus = document.activeElement;
 
-  const tagsHtml = cert.tags ? cert.tags.map(t => getTagHtml(t)).join('') : '';
-  const verifyLink = cert.verifyUrl 
+  const tagsHtml = cert.tags ? cert.tags.map(tg => getTagHtml(tg)).join('') : '';
+  const verifyLink = cert.verifyUrl
     ? `<a href="${cert.verifyUrl}" target="_blank" rel="noopener noreferrer" class="modal-link">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        Verify Certificate
-       </a>` 
+        ${t('certs.verify')}
+       </a>`
     : '';
 
   const modal = document.createElement('div');
@@ -58,8 +60,8 @@ function openCertModal(cert) {
   modal.innerHTML = `
     <div class="modal-content">
       <div class="modal-gallery">
-        ${cert.image 
-          ? `<img src="${cert.image}" alt="${cert.title}" class="modal-cert-img">` 
+        ${cert.image
+          ? `<img src="${cert.image}" alt="${cert.title}" class="modal-cert-img">`
           : `<div class="modal-gallery-placeholder"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg></div>`
         }
       </div>
@@ -67,8 +69,8 @@ function openCertModal(cert) {
         <button class="modal-close" id="cert-modal-close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
         <h2 class="modal-title">${cert.title}</h2>
         <div class="modal-meta">
-          <div class="modal-meta-item"><strong>Issuer:</strong> ${cert.issuer}</div>
-          <div class="modal-meta-item"><strong>Date:</strong> ${cert.date}</div>
+          <div class="modal-meta-item"><strong>${t('certs.issuer')}:</strong> ${cert.issuer}</div>
+          <div class="modal-meta-item"><strong>${t('certs.date')}:</strong> ${cert.date}</div>
         </div>
         <p class="modal-description">${cert.description}</p>
         <div class="modal-tags">${tagsHtml}</div>
@@ -106,8 +108,8 @@ function openCertModal(cert) {
 }
 
 function renderCertCard(cert, index) {
-  const tagsHtml = cert.tags ? `<div class="cert-tags">${cert.tags.map(t => getTagHtml(t)).join('')}</div>` : '';
-  
+  const tagsHtml = cert.tags ? `<div class="cert-tags">${cert.tags.map(tg => getTagHtml(tg)).join('')}</div>` : '';
+
   const imageHtml = cert.image
     ? `<img src="${cert.image}" alt="${cert.title}" loading="lazy">`
     : `<div class="cert-image-placeholder">
@@ -120,7 +122,7 @@ function renderCertCard(cert, index) {
         ${imageHtml}
         <div class="project-thumbnail-overlay">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-            <span>View Certificate</span>
+            <span>${t('certs.viewCertificate')}</span>
         </div>
       </div>
       <div class="cert-body">
@@ -134,16 +136,15 @@ function renderCertCard(cert, index) {
 }
 
 export async function renderCertificates() {
-  const res = await fetch('data/certificates.json');
-  certificatesData = await res.json();
+  certificatesData = await loadLocalizedData('certificates');
 
   const cards = certificatesData.map((c, i) => renderCertCard(c, i)).join('');
 
   return `
     <div class="page">
       <div class="section-header fade-in">
-        <h2 class="section-title">Certificates</h2>
-        <p class="section-subtitle">Professional certifications and courses I've completed.</p>
+        <h2 class="section-title">${t('certs.title')}</h2>
+        <p class="section-subtitle">${t('certs.subtitle')}</p>
         <div class="section-line"></div>
       </div>
       <div class="certs-grid">

@@ -8,7 +8,7 @@
   <title>Mohammad Ghoreishi | Python Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -20,11 +20,23 @@
       </a>
       <div class="nav-right">
         <div class="nav-links" id="nav-links">
-          <a href="#/" class="nav-link active" data-link>Home</a>
-          <a href="#/projects" class="nav-link" data-link>Projects</a>
-          <a href="#/certificates" class="nav-link" data-link>Certificates</a>
-          <a href="#/experience" class="nav-link" data-link>Experience</a>
+          <a href="#/" class="nav-link active" data-link data-i18n="nav.home">Home</a>
+          <a href="#/projects" class="nav-link" data-link data-i18n="nav.projects">Projects</a>
+          <a href="#/certificates" class="nav-link" data-link data-i18n="nav.certificates">Certificates</a>
+          <a href="#/experience" class="nav-link" data-link data-i18n="nav.experience">Experience</a>
 
+        </div>
+        <div class="lang-switcher" id="lang-switcher">
+          <button class="lang-btn" id="lang-btn" aria-label="Change language" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            <span id="lang-current-label">EN</span>
+            <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+          </button>
+          <div class="lang-dropdown" id="lang-dropdown" role="menu">
+            <button class="lang-option" data-lang="en" role="menuitem"><span class="lang-option-label">EN</span><span class="lang-option-name">English</span></button>
+            <button class="lang-option" data-lang="fa" role="menuitem"><span class="lang-option-label">فا</span><span class="lang-option-name">فارسی</span></button>
+            <button class="lang-option" data-lang="de" role="menuitem"><span class="lang-option-label">DE</span><span class="lang-option-name">Deutsch</span></button>
+          </div>
         </div>
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
           <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
@@ -45,7 +57,7 @@
     <div class="footer-container">
       <div class="footer-left">
         <span class="footer-logo"><span class="logo-bracket">{</span><span class="logo-text">MG</span><span class="logo-bracket">}</span></span>
-        <p class="footer-text">Built with care. Powered by code.</p>
+        <p class="footer-text" data-i18n="footer.tagline">Built with care. Powered by code.</p>
       </div>
       <div class="footer-links">
         <a href="https://github.com/MG-530" target="_blank" rel="noopener noreferrer" class="footer-social" aria-label="GitHub">

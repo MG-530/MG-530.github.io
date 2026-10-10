@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "role": "RPA-Entwickler",
+    "type": "Freelance / Vertraglich",
+    "company": "Zanjan Science and Technology Park",
+    "period": "Juni 2025 - Heute",
+    "duration": "12 Monate",
+    "location": "Iran",
+    "description": "Konzeption und Entwicklung von Automatisierungssystemen zur Verkaufsdatenintegration und Kundenanalyse.",
+    "highlights": [
+      "Konzeption und Entwicklung eines webbasierten Systems zur Integration, Analyse und Abstimmung von Verkaufs- und Bankdaten, das 100 % der manuellen Dateneingabe eliminiert und operative Fehler um 20 % reduziert hat.",
+      "Aufbau eines intelligenten Vertriebsassistenten, der Kunden-Datenscraping und -analyse automatisiert hat, mit 10 % höherer Anrufzielgenauigkeit und 5 % höherer Conversion-Rate."
+    ],
+    "skills": ["Python", "Django", "RPA", "Data Scraping", "Selenium", "PostgreSQL"]
+  },
+  {
+    "id": 2,
+    "role": "Data-Scraping- & Integrationsspezialist",
+    "type": "Freelance / Teilzeit-Projekt",
+    "company": "eltshop.ir",
+    "period": "Februar 2025 - November 2025",
+    "duration": "9 Monate",
+    "location": "Iran",
+    "description": "Aufbau von Datenpipelines und KI-Modulen für die Verarbeitung von Bildungsinhalten und Metadaten-Generierung.",
+    "highlights": [
+      "Aufbau einer Datenpipeline zum Scrapen und Normalisieren von Bildungsinhalten aus verschiedenen Online-Quellen, die die Datenzugriffszeit um 70 % reduziert und das verarbeitete Datenvolumen verdreifacht hat.",
+      "Konzeption und Implementierung von KI-Modulen zur automatischen Generierung neuer Metadatenfelder und Anreicherung von Trainingsdatensätzen."
+    ],
+    "skills": ["Python", "Data Scraping", "AI/ML", "Pandas", "NumPy"]
+  },
+  {
+    "id": 3,
+    "role": "WordPress-Entwickler",
+    "type": "Vollzeit",
+    "company": "Arsham",
+    "period": "März 2021 - August 2023",
+    "duration": "2 Jahre, 5 Monate",
+    "location": "Iran",
+    "description": "Anpassung und Entwicklung von WordPress-Themes und Betreuung mehrerer E-Commerce- und Unternehmenswebsites.",
+    "highlights": [
+      "Anpassung und Entwicklung von WordPress-Themes mit Elementor und eigenem Code (PHP, HTML, CSS) für spezifische Kundenanforderungen und Detailkorrekturen.",
+      "Betreuung und Weiterentwicklung der Inhalte mehrerer E-Commerce- und Unternehmenswebsites."
+    ],
+    "skills": ["WordPress", "PHP", "HTML", "CSS", "Elementor"]
+  }
+]
