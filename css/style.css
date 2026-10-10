@@ -420,6 +420,14 @@ html[data-theme="light"] .theme-toggle .icon-moon {
   max-width: 560px;
 }
 
+.hero-open-to {
+  font-size: 0.95rem;
+  color: var(--accent);
+  line-height: 1.7;
+  max-width: 560px;
+  margin-top: 12px;
+}
+
 .hero-actions {
   display: flex;
   align-items: center;

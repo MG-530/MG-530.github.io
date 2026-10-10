@@ -26,9 +26,11 @@
     "technologies": "Technologien & Tools",
     "programmingLanguages": "Programmiersprachen",
     "education": "Ausbildung",
+    "publications": "Veröffentlichungen",
     "contact": "Kontakt",
     "emailWord": "E-Mail",
-    "gpa": "Note"
+    "gpa": "Note",
+    "openToRoles": "Offen für KI/ML-, Python- und Automatisierungsrollen — Praktika, Freelance oder Forschungskooperationen."
   },
   "projects": {
     "title": "Projekte & Arbeiten",

@@ -4,12 +4,12 @@
     "name": "Soft Clustering Python Library",
     "client": "Open-Source-Beitrag",
     "period": "2024",
-    "description": "Mitarbeit an einer Bibliothek, die über 40 wichtige Soft-Clustering-Algorithmen aus wissenschaftlichen Arbeiten implementiert.",
+    "description": "Mitarbeit an SCPP, einer Bibliothek, die über 40 wichtige Soft-Clustering-Algorithmen aus wissenschaftlichen Arbeiten implementiert. Veröffentlicht als arXiv-Arbeit (arXiv:2607.19620).",
     "thumbnail": "assets/projects/clustering-thumb.png",
     "gallery": [],
     "visibility": "public",
     "links": {
-      "live": null,
+      "live": "https://arxiv.org/abs/2607.19620",
       "github": "https://github.com/soft-clustering/soft-clustering"
     },
     "tags": [

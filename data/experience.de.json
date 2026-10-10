@@ -3,19 +3,34 @@
     "id": 1,
     "role": "RPA-Entwickler",
     "type": "Freelance / Vertraglich",
-    "company": "Zanjan Science and Technology Park",
+    "company": "Azarpajooh",
     "period": "Juni 2025 - Heute",
-    "duration": "12 Monate",
-    "location": "Iran",
+    "duration": "1 Jahr, 4 Monate",
+    "location": "Zanjan, Iran",
     "description": "Konzeption und Entwicklung von Automatisierungssystemen zur Verkaufsdatenintegration und Kundenanalyse.",
     "highlights": [
       "Konzeption und Entwicklung eines webbasierten Systems zur Integration, Analyse und Abstimmung von Verkaufs- und Bankdaten, das 100 % der manuellen Dateneingabe eliminiert und operative Fehler um 20 % reduziert hat.",
       "Aufbau eines intelligenten Vertriebsassistenten, der Kunden-Datenscraping und -analyse automatisiert hat, mit 10 % höherer Anrufzielgenauigkeit und 5 % höherer Conversion-Rate."
     ],
-    "skills": ["Python", "Django", "RPA", "Data Scraping", "Selenium", "PostgreSQL"]
+    "skills": ["Python", "Django", "DRF", "RPA", "Data Scraping", "Selenium", "PostgreSQL"]
   },
   {
     "id": 2,
+    "role": "WordPress-Support & Wartung",
+    "type": "Freelance",
+    "company": "kanooneabzar",
+    "period": "April 2025 - Heute",
+    "duration": "1 Jahr, 6 Monate",
+    "location": "Iran",
+    "description": "Laufender WordPress-Support und -Wartung — Entwicklung, Anpassung, Optimierung und WooCommerce-Verbesserungen für Kunden-Websites.",
+    "highlights": [
+      "Entwicklung, Anpassung, Optimierung und Implementierungsaufgaben über WordPress-Websites hinweg mit hoher Qualität.",
+      "Entwicklung und Optimierung verschiedener WooCommerce-Bausteine zur Verbesserung von Shop-Performance und Nutzererfahrung."
+    ],
+    "skills": ["WordPress", "WooCommerce", "PHP", "Elementor", "JavaScript"]
+  },
+  {
+    "id": 3,
     "role": "Data-Scraping- & Integrationsspezialist",
     "type": "Freelance / Teilzeit-Projekt",
     "company": "eltshop.ir",
@@ -30,7 +45,7 @@
     "skills": ["Python", "Data Scraping", "AI/ML", "Pandas", "NumPy"]
   },
   {
-    "id": 3,
+    "id": 4,
     "role": "WordPress-Entwickler",
     "type": "Vollzeit",
     "company": "Arsham",

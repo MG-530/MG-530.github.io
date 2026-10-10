@@ -4,12 +4,12 @@
     "name": "Soft Clustering Python Library",
     "client": "مشارکت متن‌باز",
     "period": "2024",
-    "description": "مشارکت در کتابخانه‌ای که بیش از ۴۰ الگوریتم کلیدی خوشه‌بندی نرم (فازی) از مقالات علمی را پیاده‌سازی می‌کند.",
+    "description": "مشارکت در SCPP، کتابخانه‌ای که بیش از ۴۰ الگوریتم کلیدی خوشه‌بندی نرم (فازی) از مقالات علمی را پیاده‌سازی می‌کند. این پروژه به صورت مقاله arXiv (arXiv:2607.19620) منتشر شده است.",
     "thumbnail": "assets/projects/clustering-thumb.png",
     "gallery": [],
     "visibility": "public",
     "links": {
-      "live": null,
+      "live": "https://arxiv.org/abs/2607.19620",
       "github": "https://github.com/soft-clustering/soft-clustering"
     },
     "tags": [
@@ -49,7 +49,7 @@
   {
     "id": 3,
     "name": "سیستم مغایرت‌گیری داده‌های فروش و بانکی",
-    "client": "آذرپژوه",
+    "client": "آذرپژوه هوشمند ساز",
     "period": "خرداد ۱۴۰۴ - تاکنون",
     "description": "یک سیستم تحت وب برای یکپارچه‌سازی، تحلیل و مغایرت‌گیری داده‌های فروش و بانکی که ورود دستی داده‌ها را ۱۰۰٪ حذف و خطاهای عملیاتی را ۲۰٪ کاهش داد.",
     "thumbnail": "assets/projects/reconciliation-thumb.png",

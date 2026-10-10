@@ -1,7 +1,7 @@
 {
   "name": "Seyed Mohammad Ghoreishi",
   "title": "Python-Entwickler",
-  "bio": "Full-Stack-Entwickler mit Schwerpunkt auf Python und Django, mit praktischer Erfahrung in der Entwicklung von Softwarelösungen, Prozessautomatisierung (RPA) und Data Scraping. Begeistert davon, KI- und Machine-Learning-Techniken in Webanwendungen zu integrieren, um intelligente und datengetriebene Produkte zu entwickeln.",
+  "bio": "Full-Stack-Entwickler mit Schwerpunkt Python und Django/DRF, mit praktischer Erfahrung in der Entwicklung von Softwarelösungen, Prozessautomatisierung (RPA) und Data Scraping. Praxiserfahrung in Machine Learning und Computer Vision (OpenCV, scikit-learn, PyTorch/TensorFlow) sowie RAG- und LLM-Experimenten. Begeistert davon, KI in Webanwendungen zu integrieren und intelligente, datengetriebene Produkte zu entwickeln.",
   "email": "mohammad.ghoreishi530@gmail.com",
   "phone": "+98 903 315 8258",
   "location": "Iran",
@@ -13,7 +13,7 @@
   "resumeFile": "assets/resume.pdf",
   "skills": {
     "core": ["Python (Advanced)", "Robotic Process Automation (RPA)", "Machine Learning (ML)", "Data Scraping", "API Development (REST)", "Full-Stack Web Development"],
-    "frameworks": ["Django", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV"],
+    "frameworks": ["Django", "DRF", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV", "NumPy", "Pandas"],
     "databases": ["PostgreSQL", "SQLite", "Docker", "Git", "Selenium", "Arch Linux"],
     "languages": [
       { "name": "Python", "level": "Advanced" },
@@ -24,8 +24,16 @@
   "education": {
     "degree": "Bachelor of Science: Informatik",
     "university": "Universität Guilan, Iran",
-    "period": "Oktober 2022 - Februar 2026",
+    "period": "Abschluss Februar 2026",
     "gpa": "16.24 / 20",
     "coursework": ["Datenstrukturen", "Algorithmen", "Softwaretechnik", "Datenbanksysteme", "Künstliche Intelligenz", "Maschinelles Lernen"]
-  }
+  },
+  "publications": [
+    {
+      "title": "SCPP: A Unified Python Library for Soft Clustering",
+      "venue": "arXiv:2607.19620 · 2026",
+      "role": "Mitwirkender Autor",
+      "url": "https://arxiv.org/abs/2607.19620"
+    }
+  ]
 }

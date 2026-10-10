@@ -1,7 +1,7 @@
 {
   "name": "سید محمد قریشی",
   "title": "توسعه‌دهنده پایتون",
-  "bio": "توسعه‌دهنده فول‌استک با تمرکز بر پایتون و جنگو، با تجربه عملی در توسعه راهکارهای نرم‌افزاری، اتوماسیون فرآیندها (RPA) و استخراج داده. علاقه‌مند به ترکیب تکنیک‌های هوش مصنوعی و یادگیری ماشین در اپلیکیشن‌های وب برای ساخت محصولات هوشمند و داده‌محور.",
+  "bio": "توسعه‌دهنده فول‌استک با تمرکز بر پایتون و جنگو/DRF، با تجربه عملی در توسعه راهکارهای نرم‌افزاری، اتوماسیون فرآیندها (RPA) و استخراج داده. آشنا با یادگیری ماشین و بینایی ماشین (OpenCV، scikit-learn، PyTorch/TensorFlow) و آزمایش‌های RAG و مدل‌های زبانی بزرگ. علاقه‌مند به ترکیب هوش مصنوعی با اپلیکیشن‌های وب برای ساخت محصولات هوشمند و داده‌محور.",
   "email": "mohammad.ghoreishi530@gmail.com",
   "phone": "+98 903 315 8258",
   "location": "ایران",
@@ -13,7 +13,7 @@
   "resumeFile": "assets/resume.pdf",
   "skills": {
     "core": ["Python (Advanced)", "Robotic Process Automation (RPA)", "Machine Learning (ML)", "Data Scraping", "API Development (REST)", "Full-Stack Web Development"],
-    "frameworks": ["Django", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV"],
+    "frameworks": ["Django", "DRF", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV", "NumPy", "Pandas"],
     "databases": ["PostgreSQL", "SQLite", "Docker", "Git", "Selenium", "Arch Linux"],
     "languages": [
       { "name": "Python", "level": "Advanced" },
@@ -24,8 +24,16 @@
   "education": {
     "degree": "کارشناسی علوم کامپیوتر",
     "university": "دانشگاه گیلان، ایران",
-    "period": "مهر ۱۴۰۱ - بهمن ۱۴۰۴",
+    "period": "فارغ‌التحصیل بهمن ۱۴۰۴",
     "gpa": "16.24 از 20",
     "coursework": ["ساختمان داده", "الگوریتم‌ها", "مهندسی نرم‌افزار", "سیستم‌های پایگاه داده", "هوش مصنوعی", "یادگیری ماشین"]
-  }
+  },
+  "publications": [
+    {
+      "title": "SCPP: A Unified Python Library for Soft Clustering",
+      "venue": "arXiv:2607.19620 · 2026",
+      "role": "نویسنده همکار",
+      "url": "https://arxiv.org/abs/2607.19620"
+    }
+  ]
 }

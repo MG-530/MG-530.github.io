@@ -26,9 +26,11 @@
     "technologies": "Technologies & Tools",
     "programmingLanguages": "Programming Languages",
     "education": "Education",
+    "publications": "Publications",
     "contact": "Contact",
     "emailWord": "email",
-    "gpa": "GPA"
+    "gpa": "GPA",
+    "openToRoles": "Open to AI/ML, Python, and automation roles — internships, freelance, or research collaborations."
   },
   "projects": {
     "title": "Projects & Work",

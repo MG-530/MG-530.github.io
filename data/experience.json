@@ -3,19 +3,34 @@
     "id": 1,
     "role": "RPA Developer",
     "type": "Freelance/Contract",
-    "company": "Zanjan Science and Technology Park",
+    "company": "Azarpajooh",
     "period": "June 2025 - Present",
-    "duration": "12 months",
-    "location": "Iran",
+    "duration": "1 year, 4 months",
+    "location": "Zanjan, Iran",
     "description": "Designed and developed automation systems for sales data integration and customer analysis.",
     "highlights": [
       "Designed and developed a web-based system to integrate, analyze, and reconcile sales and banking data, eliminating 100% manual data entry and reducing operational errors by 20%.",
       "Built an intelligent sales assistant system that automated customer data scraping and analysis, resulting in 10% higher call targeting accuracy and a 5% increase in conversion rate."
     ],
-    "skills": ["Python", "Django", "RPA", "Data Scraping", "Selenium", "PostgreSQL"]
+    "skills": ["Python", "Django", "DRF", "RPA", "Data Scraping", "Selenium", "PostgreSQL"]
   },
   {
     "id": 2,
+    "role": "WordPress Support & Maintenance",
+    "type": "Freelance",
+    "company": "kanooneabzar",
+    "period": "April 2025 - Present",
+    "duration": "1 year, 6 months",
+    "location": "Iran",
+    "description": "Ongoing WordPress support and maintenance — development, customization, optimization, and WooCommerce improvements for client websites.",
+    "highlights": [
+      "Handled development, customization, optimization, and implementation tasks across WordPress sites with a high level of quality.",
+      "Developed and optimized different parts of WooCommerce to improve store performance and user experience."
+    ],
+    "skills": ["WordPress", "WooCommerce", "PHP", "Elementor", "JavaScript"]
+  },
+  {
+    "id": 3,
     "role": "Data Scraping & Integration Specialist",
     "type": "Freelance/Part-time Project",
     "company": "eltshop.ir",
@@ -30,7 +45,7 @@
     "skills": ["Python", "Data Scraping", "AI/ML", "Pandas", "NumPy"]
   },
   {
-    "id": 3,
+    "id": 4,
     "role": "WordPress Developer",
     "type": "Full-time",
     "company": "Arsham",
