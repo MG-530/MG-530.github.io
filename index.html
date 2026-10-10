@@ -5,7 +5,61 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Seyed Mohammad Ghoreishi - Python Developer, Full-Stack Web Developer, AI & ML Enthusiast">
   <meta name="theme-color" content="#0a0a0b">
+  <meta name="author" content="Seyed Mohammad Ghoreishi">
+  <link rel="canonical" href="https://mg-530.github.io/">
   <title>Mohammad Ghoreishi | Python Developer</title>
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mg-530.github.io/">
+  <meta property="og:title" content="Mohammad Ghoreishi | Python Developer">
+  <meta property="og:description" content="Python Developer — Django, ML, RPA. Portfolio, projects, and experience.">
+  <meta property="og:image" content="https://mg-530.github.io/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fa_IR">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:site_name" content="Mohammad Ghoreishi">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Mohammad Ghoreishi | Python Developer">
+  <meta name="twitter:description" content="Python Developer — Django, ML, RPA. Portfolio, projects, and experience.">
+  <meta name="twitter:image" content="https://mg-530.github.io/assets/og.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/avatar.svg">
+  <link rel="apple-touch-icon" href="assets/avatar.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Seyed Mohammad Ghoreishi",
+    "url": "https://mg-530.github.io/",
+    "image": "https://mg-530.github.io/assets/avatar.jpg",
+    "email": "mailto:mohammad.ghoreishi530@gmail.com",
+    "jobTitle": "Python Developer",
+    "description": "Python Developer — Django/DRF, Machine Learning, RPA, Data Scraping.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "IR"
+    },
+    "sameAs": [
+      "https://github.com/MG-530",
+      "https://linkedin.com/in/mg530",
+      "https://t.me/mg530"
+    ],
+    "knowsAbout": [
+      "Python", "Django", "Django REST Framework", "Machine Learning",
+      "Computer Vision", "Robotic Process Automation", "Data Scraping",
+      "WordPress", "PostgreSQL"
+    ],
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Guilan"
+    }
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Vazirmatn:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -22,10 +76,15 @@
         <div class="nav-links" id="nav-links">
           <a href="#/" class="nav-link active" data-link data-i18n="nav.home">Home</a>
           <a href="#/projects" class="nav-link" data-link data-i18n="nav.projects">Projects</a>
+          <a href="#/blog" class="nav-link" data-link data-i18n="nav.blog">Blog</a>
           <a href="#/certificates" class="nav-link" data-link data-i18n="nav.certificates">Certificates</a>
           <a href="#/experience" class="nav-link" data-link data-i18n="nav.experience">Experience</a>
-
+          <a href="#/now" class="nav-link" data-link data-i18n="nav.now">Now</a>
         </div>
+        <button class="palette-hint" id="palette-hint" aria-label="Open command palette" title="Ctrl+K">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          <span>Ctrl+K</span>
+        </button>
         <div class="lang-switcher" id="lang-switcher">
           <button class="lang-btn" id="lang-btn" aria-label="Change language" aria-haspopup="true" aria-expanded="false">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
@@ -52,6 +111,23 @@
   </nav>
 
   <main class="main-content" id="app"></main>
+
+  <div class="toast-container" id="toast-container"></div>
+
+  <div class="palette-overlay" id="palette-overlay" hidden>
+    <div class="palette" role="dialog" aria-modal="true" aria-label="Command palette">
+      <div class="palette-input-row">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="palette-input" class="palette-input" autocomplete="off" spellcheck="false" placeholder="Type a command...">
+        <kbd class="palette-esc">ESC</kbd>
+      </div>
+      <ul class="palette-list" id="palette-list" role="listbox"></ul>
+      <div class="palette-footer">
+        <span><kbd>↑</kbd><kbd>↓</kbd> <span data-i18n="palette.navigate">navigate</span></span>
+        <span><kbd>↵</kbd> <span data-i18n="palette.select">select</span></span>
+      </div>
+    </div>
+  </div>
 
   <footer class="footer">
     <div class="footer-container">
