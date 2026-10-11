@@ -1,53 +1,6 @@
 [
   {
     "id": 1,
-    "name": "Soft Clustering Python Library",
-    "client": "مشارکت متن‌باز",
-    "period": "2024",
-    "description": "مشارکت در SCPP، کتابخانه‌ای که بیش از ۴۰ الگوریتم کلیدی خوشه‌بندی نرم (فازی) از مقالات علمی را پیاده‌سازی می‌کند. این پروژه به صورت مقاله arXiv (arXiv:2607.19620) منتشر شده است.",
-    "thumbnail": "assets/projects/clustering-thumb.png",
-    "gallery": [],
-    "visibility": "public",
-    "links": {
-      "live": "https://arxiv.org/abs/2607.19620",
-      "github": "https://github.com/soft-clustering/soft-clustering"
-    },
-    "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "Python", "type": "skill" },
-      { "label": "NumPy", "type": "skill" },
-      { "label": "scikit-learn", "type": "skill" },
-      { "label": "Open Source", "type": "skill" }
-    ]
-  },
-  {
-    "id": 2,
-    "name": "Foodio",
-    "client": "شخصی / عمومی",
-    "period": "آبان ۱۴۰۴ - تاکنون",
-    "description": "فودیو یک پلتفرم اتوماسیون وب مبتنی بر فلاتر است که برای خودکارسازی فرآیند رزرو غذا در دانشگاه‌های ایران با سیستم سماد طراحی شده و رزرو دستی را حذف و عملیات را در سراسر دانشگاه‌ها ساده می‌کند.",
-    "thumbnail": "assets/projects/foodio-thumb.png",
-    "gallery": [
-      "assets/projects/foodio1.jpg",
-      "assets/projects/foodio2.jpg",
-      "assets/projects/foodio3.jpg",
-      "assets/projects/foodio4.jpg"
-    ],
-    "visibility": "public",
-    "links": {
-      "live": null,
-      "github": "https://github.com/hesamzs/Foodio"
-    },
-    "tags": [
-      { "label": "In Progress", "type": "status" },
-      { "label": "Flutter", "type": "skill" },
-      { "label": "Web Automation", "type": "skill" },
-      { "label": "Python", "type": "skill" },
-      { "label": "Open Source", "type": "skill" }
-    ]
-  },
-  {
-    "id": 3,
     "name": "سیستم مغایرت‌گیری داده‌های فروش و بانکی",
     "client": "آذرپژوه هوشمند ساز",
     "period": "خرداد ۱۴۰۴ - تاکنون",
@@ -65,29 +18,78 @@
       "github": null
     },
     "tags": [
-      { "label": "In Progress", "type": "status" },
-      { "label": "Python", "type": "skill" },
-      { "label": "Django", "type": "skill" },
-      { "label": "PostgreSQL", "type": "skill" },
-      { "label": "REST API", "type": "skill" }
+      {
+        "label": "In Progress",
+        "type": "status"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "Django",
+        "type": "skill"
+      },
+      {
+        "label": "PostgreSQL",
+        "type": "skill"
+      },
+      {
+        "label": "REST API",
+        "type": "skill"
+      }
     ]
   },
   {
-    "id": 4,
-    "name": "برنامه‌ریز انتخاب واحد دانشگاه (فرانت‌اند)",
-    "client": "پروژه دانشگاهی",
-    "period": "مهر ۱۴۰۴ - آذر ۱۴۰۴",
-    "description": "یک رابط مدیریت انتخاب واحد دانشگاه فقط فرانت‌اند که با ری‌اکت ساخته شد. این سیستم برای کمک به سازماندهی برنامه‌های درسی با در نظر گرفتن نام اساتید، تعریف کلاس‌ها، انواع کلاس و قیود تداخل طراحی شد و بر ارائه رابط کاربری ساده برای شبیه‌سازی و برنامه‌ریزی سناریوهای ثبت‌نام تمرکز داشت، بدون اتصال به بک‌اند.",
-    "thumbnail": "assets/projects/unischedule-thumb.png",
+    "id": 2,
+    "name": "Soft Clustering Python Library",
+    "client": "مشارکت متن‌باز",
+    "period": "2024",
+    "description": "مشارکت در SCPP، کتابخانه‌ای که بیش از ۴۰ الگوریتم کلیدی خوشه‌بندی نرم (فازی) از مقالات علمی را پیاده‌سازی می‌کند. این پروژه به صورت مقاله arXiv (arXiv:2607.19620) منتشر شده است.",
+    "thumbnail": "assets/projects/clustering-thumb.png",
+    "gallery": [],
+    "visibility": "public",
+    "links": {
+      "live": "https://arxiv.org/abs/2607.19620",
+      "github": "https://github.com/soft-clustering/soft-clustering"
+    },
+    "tags": [
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "NumPy",
+        "type": "skill"
+      },
+      {
+        "label": "scikit-learn",
+        "type": "skill"
+      },
+      {
+        "label": "Open Source",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "سیستم مدیریت کلاس‌های آموزشی",
+    "client": "ارشام",
+    "period": "فروردین ۱۴۰۱ - خرداد ۱۴۰۱",
+    "description": "توسعه یک سیستم تحت وب خصوصی برای مدیریت و ارزیابی کلاس‌های آموزشی. این پلتفرم شامل ثبت حضور جلسات، ارسال تمرین دانشجویان، پرسش و پاسخ، نمره‌دهی تمرین‌ها و مدیریت جامع اطلاعات دانشجویان بود و با جنگو ساخته شد.",
+    "thumbnail": "assets/projects/class-management-thumb.png",
     "gallery": [
-      "assets/projects/unischedule1.png",
-      "assets/projects/unischedule2.png",
-      "assets/projects/unischedule3.png",
-      "assets/projects/unischedule4.png",
-      "assets/projects/unischedule5.png",
-      "assets/projects/unischedule6.png",
-      "assets/projects/unischedule7.png",
-      "assets/projects/unischedule8.png"
+      "assets/projects/class-management1.jpg",
+      "assets/projects/class-management2.jpg",
+      "assets/projects/class-management3.jpg",
+      "assets/projects/class-management4.jpg",
+      "assets/projects/class-management5.jpg",
+      "assets/projects/class-management6.jpg"
     ],
     "visibility": "private",
     "links": {
@@ -95,11 +97,71 @@
       "github": null
     },
     "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "React", "type": "skill" },
-      { "label": "Frontend", "type": "skill" },
-      { "label": "UI Design", "type": "skill" },
-      { "label": "University", "type": "skill" }
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "Django",
+        "type": "skill"
+      },
+      {
+        "label": "UX/UI",
+        "type": "skill"
+      },
+      {
+        "label": "Web App",
+        "type": "skill"
+      },
+      {
+        "label": "Education",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Foodio",
+    "client": "شخصی / عمومی",
+    "period": "آبان ۱۴۰۴ - تاکنون",
+    "description": "فودیو یک پلتفرم اتوماسیون وب مبتنی بر فلاتر است که برای خودکارسازی فرآیند رزرو غذا در دانشگاه‌های ایران با سیستم سماد طراحی شده و رزرو دستی را حذف و عملیات را در سراسر دانشگاه‌ها ساده می‌کند.",
+    "thumbnail": "assets/projects/foodio-thumb.png",
+    "gallery": [
+      "assets/projects/foodio1.jpg",
+      "assets/projects/foodio2.jpg",
+      "assets/projects/foodio3.jpg",
+      "assets/projects/foodio4.jpg"
+    ],
+    "visibility": "public",
+    "links": {
+      "live": null,
+      "github": "https://github.com/hesamzs/Foodio"
+    },
+    "tags": [
+      {
+        "label": "In Progress",
+        "type": "status"
+      },
+      {
+        "label": "Flutter",
+        "type": "skill"
+      },
+      {
+        "label": "Web Automation",
+        "type": "skill"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "Open Source",
+        "type": "skill"
+      }
     ]
   },
   {
@@ -121,35 +183,30 @@
       "github": null
     },
     "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "Python", "type": "skill" },
-      { "label": "Web Scraping", "type": "skill" },
-      { "label": "Automation", "type": "skill" },
-      { "label": "PDF Processing", "type": "skill" }
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "Web Scraping",
+        "type": "skill"
+      },
+      {
+        "label": "Automation",
+        "type": "skill"
+      },
+      {
+        "label": "PDF Processing",
+        "type": "skill"
+      }
     ]
   },
   {
     "id": 6,
-    "name": "طبقه‌بندی تصویر دانه سویا",
-    "client": "پروژه دانشگاهی",
-    "period": "2024",
-    "description": "پیاده‌سازی الگوریتم‌های سنتی پردازش تصویر و تکنیک‌های یادگیری ماشین برای طبقه‌بندی و دسته‌بندی خودکار دانه‌های سویا.",
-    "thumbnail": null,
-    "gallery": [],
-    "visibility": "private",
-    "links": {
-      "live": null,
-      "github": null
-    },
-    "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "Python", "type": "skill" },
-      { "label": "OpenCV", "type": "skill" },
-      { "label": "scikit-learn", "type": "skill" }
-    ]
-  },
-  {
-    "id": 7,
     "name": "پایپ‌لاین داده محتوای آموزشی",
     "client": "eltshop.ir",
     "period": "بهمن ۱۴۰۳ - آبان ۱۴۰۴",
@@ -162,48 +219,119 @@
       "github": null
     },
     "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "Python", "type": "skill" },
-      { "label": "Data Scraping", "type": "skill" },
-      { "label": "Selenium", "type": "skill" },
-      { "label": "AI/ML", "type": "skill" }
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "Data Scraping",
+        "type": "skill"
+      },
+      {
+        "label": "Selenium",
+        "type": "skill"
+      },
+      {
+        "label": "AI/ML",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "WortSchatz",
+    "client": "شخصی",
+    "period": "شهریور ۱۴۰۵ - تاکنون",
+    "description": "WortSchatz یک مربی واژگان آلمانی با محوریت فارسی است که با فلاتر و بر پایه کتاب‌های Starten Wir (A1/A2) ساخته شده. تکرار فاصله‌دار لایتنر، تمرین حروف تعریف (der/die/das)، جدول کامل صرف افعال، تمرین نوشتاری با ورودی صوتی، استریک روزانه و ویجت صفحه اصلی — همه به‌صورت کاملاً آفلاین با SQLite.",
+    "thumbnail": "assets/projects/wortschatz-thumb.png",
+    "gallery": [
+      "assets/projects/wortschatz1.jpeg",
+      "assets/projects/wortschatz2.jpeg",
+      "assets/projects/wortschatz3.jpeg",
+      "assets/projects/wortschatz4.jpeg",
+      "assets/projects/wortschatz5.jpeg",
+      "assets/projects/wortschatz6.jpeg"
+    ],
+    "visibility": "public",
+    "links": {
+      "live": null,
+      "github": "https://github.com/MG-530/WortSchatz"
+    },
+    "tags": [
+      {
+        "label": "In Progress",
+        "type": "status"
+      },
+      {
+        "label": "Flutter",
+        "type": "skill"
+      },
+      {
+        "label": "Dart",
+        "type": "skill"
+      },
+      {
+        "label": "SQLite",
+        "type": "skill"
+      },
+      {
+        "label": "Open Source",
+        "type": "skill"
+      }
     ]
   },
   {
     "id": 8,
-    "name": "Yudbuy",
-    "client": "yudbuy.com",
-    "period": "خرداد ۱۴۰۱ – مرداد ۱۴۰۱",
-    "description": "طراحی و پیاده‌سازی صفحات یک فروشگاه اینترنتی وردپرسی با المنتور، با تمرکز بر چیدمان، تجربه کاربری و طراحی ریسپانسیو. سایت دیگر فعال نیست و تمام محتوا، برند و مالکیت متعلق به کارفرما است.",
-    "thumbnail": "assets/projects/yudbuy-thumb.jpg",
-    "gallery": ["assets/projects/yudbuy1.png"],
+    "name": "طبقه‌بندی تصویر دانه سویا",
+    "client": "پروژه دانشگاهی",
+    "period": "2024",
+    "description": "پیاده‌سازی الگوریتم‌های سنتی پردازش تصویر و تکنیک‌های یادگیری ماشین برای طبقه‌بندی و دسته‌بندی خودکار دانه‌های سویا.",
+    "thumbnail": null,
+    "gallery": [],
     "visibility": "private",
     "links": {
       "live": null,
       "github": null
     },
     "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "WordPress", "type": "skill" },
-      { "label": "Elementor", "type": "skill" },
-      { "label": "E-commerce", "type": "skill" },
-      { "label": "Web Design", "type": "skill" }
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "OpenCV",
+        "type": "skill"
+      },
+      {
+        "label": "scikit-learn",
+        "type": "skill"
+      }
     ]
   },
   {
     "id": 9,
-    "name": "سیستم مدیریت کلاس‌های آموزشی",
-    "client": "ارشام",
-    "period": "فروردین ۱۴۰۱ - خرداد ۱۴۰۱",
-    "description": "توسعه یک سیستم تحت وب خصوصی برای مدیریت و ارزیابی کلاس‌های آموزشی. این پلتفرم شامل ثبت حضور جلسات، ارسال تمرین دانشجویان، پرسش و پاسخ، نمره‌دهی تمرین‌ها و مدیریت جامع اطلاعات دانشجویان بود و با جنگو ساخته شد.",
-    "thumbnail": "assets/projects/class-management-thumb.png",
+    "name": "برنامه‌ریز انتخاب واحد دانشگاه (فرانت‌اند)",
+    "client": "پروژه دانشگاهی",
+    "period": "مهر ۱۴۰۴ - آذر ۱۴۰۴",
+    "description": "یک رابط مدیریت انتخاب واحد دانشگاه فقط فرانت‌اند که با ری‌اکت ساخته شد. این سیستم برای کمک به سازماندهی برنامه‌های درسی با در نظر گرفتن نام اساتید، تعریف کلاس‌ها، انواع کلاس و قیود تداخل طراحی شد و بر ارائه رابط کاربری ساده برای شبیه‌سازی و برنامه‌ریزی سناریوهای ثبت‌نام تمرکز داشت، بدون اتصال به بک‌اند.",
+    "thumbnail": "assets/projects/unischedule-thumb.png",
     "gallery": [
-      "assets/projects/class-management1.jpg",
-      "assets/projects/class-management2.jpg",
-      "assets/projects/class-management3.jpg",
-      "assets/projects/class-management4.jpg",
-      "assets/projects/class-management5.jpg",
-      "assets/projects/class-management6.jpg"
+      "assets/projects/unischedule1.png",
+      "assets/projects/unischedule2.png",
+      "assets/projects/unischedule3.png",
+      "assets/projects/unischedule4.png",
+      "assets/projects/unischedule5.png",
+      "assets/projects/unischedule6.png",
+      "assets/projects/unischedule7.png",
+      "assets/projects/unischedule8.png"
     ],
     "visibility": "private",
     "links": {
@@ -211,12 +339,26 @@
       "github": null
     },
     "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "Python", "type": "skill" },
-      { "label": "Django", "type": "skill" },
-      { "label": "UX/UI", "type": "skill" },
-      { "label": "Web App", "type": "skill" },
-      { "label": "Education", "type": "skill" }
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "React",
+        "type": "skill"
+      },
+      {
+        "label": "Frontend",
+        "type": "skill"
+      },
+      {
+        "label": "UI Design",
+        "type": "skill"
+      },
+      {
+        "label": "University",
+        "type": "skill"
+      }
     ]
   },
   {
@@ -226,19 +368,77 @@
     "period": "خرداد ۱۴۰۰ – مرداد ۱۴۰۰",
     "description": "طراحی و پیاده‌سازی یک وب‌سایت فروشگاهی کامل با وردپرس و المنتور شامل همه صفحات اصلی مانند خانه، لیست محصولات و جزئیات محصول. تمرکز بر ساختار چیدمان، طراحی ریسپانسیو و تجربه کاربری یکپارچه. توجه: وب‌سایت فعلی با طراحی و پیاده‌سازی اولیه متفاوت است.",
     "thumbnail": "assets/projects/mahyar-thumb.png",
-    "gallery": ["assets/projects/mahyar1.png"],
+    "gallery": [
+      "assets/projects/mahyar1.png"
+    ],
     "visibility": "public",
     "links": {
       "live": "https://mahyarco.com",
       "github": null
     },
     "tags": [
-      { "label": "Completed", "type": "status" },
-      { "label": "WordPress", "type": "skill" },
-      { "label": "Elementor", "type": "skill" },
-      { "label": "E-commerce", "type": "skill" },
-      { "label": "Web Design", "type": "skill" },
-      { "label": "UI/UX", "type": "skill" }
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "WordPress",
+        "type": "skill"
+      },
+      {
+        "label": "Elementor",
+        "type": "skill"
+      },
+      {
+        "label": "E-commerce",
+        "type": "skill"
+      },
+      {
+        "label": "Web Design",
+        "type": "skill"
+      },
+      {
+        "label": "UI/UX",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Yudbuy",
+    "client": "yudbuy.com",
+    "period": "خرداد ۱۴۰۱ – مرداد ۱۴۰۱",
+    "description": "طراحی و پیاده‌سازی صفحات یک فروشگاه اینترنتی وردپرسی با المنتور، با تمرکز بر چیدمان، تجربه کاربری و طراحی ریسپانسیو. سایت دیگر فعال نیست و تمام محتوا، برند و مالکیت متعلق به کارفرما است.",
+    "thumbnail": "assets/projects/yudbuy-thumb.jpg",
+    "gallery": [
+      "assets/projects/yudbuy1.png"
+    ],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "WordPress",
+        "type": "skill"
+      },
+      {
+        "label": "Elementor",
+        "type": "skill"
+      },
+      {
+        "label": "E-commerce",
+        "type": "skill"
+      },
+      {
+        "label": "Web Design",
+        "type": "skill"
+      }
     ]
   }
 ]

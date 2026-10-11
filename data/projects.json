@@ -1,83 +1,6 @@
 [
   {
     "id": 1,
-    "name": "Soft Clustering Python Library",
-    "client": "Open Source Contribution",
-    "period": "2024",
-    "description": "Contributed to SCPP, a library implementing over 40 key soft clustering algorithms from scientific papers. Published as an arXiv paper (arXiv:2607.19620).",
-    "thumbnail": "assets/projects/clustering-thumb.png",
-    "gallery": [],
-    "visibility": "public",
-    "links": {
-      "live": "https://arxiv.org/abs/2607.19620",
-      "github": "https://github.com/soft-clustering/soft-clustering"
-    },
-    "tags": [
-      {
-        "label": "Completed",
-        "type": "status"
-      },
-      {
-        "label": "Python",
-        "type": "skill"
-      },
-      {
-        "label": "NumPy",
-        "type": "skill"
-      },
-      {
-        "label": "scikit-learn",
-        "type": "skill"
-      },
-      {
-        "label": "Open Source",
-        "type": "skill"
-      }
-    ]
-  },
-  {
-    "id": 2,
-    "name": "Foodio",
-    "client": "Personal / Public",
-    "period": "November 2025 - Present",
-    "description": "Foodio is a Flutter-based and web automation platform designed to automate the food reservation process for all users in Iranian universities using the Samad system, eliminating manual reservations and streamlining operations across campuses.",
-    "thumbnail": "assets/projects/foodio-thumb.png",
-    "gallery": [
-      "assets/projects/foodio1.jpg",
-      "assets/projects/foodio2.jpg",
-      "assets/projects/foodio3.jpg",
-      "assets/projects/foodio4.jpg"
-    ],
-    "visibility": "public",
-    "links": {
-      "live": null,
-      "github": "https://github.com/hesamzs/Foodio"
-    },
-    "tags": [
-      {
-        "label": "In Progress",
-        "type": "status"
-      },
-      {
-        "label": "Flutter",
-        "type": "skill"
-      },
-      {
-        "label": "Web Automation",
-        "type": "skill"
-      },
-      {
-        "label": "Python",
-        "type": "skill"
-      },
-      {
-        "label": "Open Source",
-        "type": "skill"
-      }
-    ]
-  },
-  {
-    "id": 3,
     "name": "Sales & Banking Data Reconciliation System",
     "client": "Azarpajooh",
     "period": "June 2025 - Present",
@@ -118,21 +41,55 @@
     ]
   },
   {
-    "id": 4,
-    "name": "UniSchedule Planner (Frontend)",
-    "client": "University Project",
-    "period": "October 2025 - December 2025",
-    "description": "A frontend-only university course selection management interface built with React. The system was designed to assist in organizing course schedules by taking instructor names, class definitions, class types, and conflict constraints into account. It focused on providing an intuitive UI for simulating and planning course enrollment scenarios without backend integration.",
-    "thumbnail": "assets/projects/unischedule-thumb.png",
+    "id": 2,
+    "name": "Soft Clustering Python Library",
+    "client": "Open Source Contribution",
+    "period": "2024",
+    "description": "Contributed to SCPP, a library implementing over 40 key soft clustering algorithms from scientific papers. arXiv preprint: arXiv:2607.19620.",
+    "thumbnail": "assets/projects/clustering-thumb.png",
+    "gallery": [],
+    "visibility": "public",
+    "links": {
+      "live": "https://arxiv.org/abs/2607.19620",
+      "github": "https://github.com/soft-clustering/soft-clustering"
+    },
+    "tags": [
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "NumPy",
+        "type": "skill"
+      },
+      {
+        "label": "scikit-learn",
+        "type": "skill"
+      },
+      {
+        "label": "Open Source",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Class Management System",
+    "client": "Arsham",
+    "period": "April 2022 - June 2022",
+    "description": "Developed a private web-based system for managing and evaluating academic classes. The platform included session attendance tracking, student exercise submission, Q&A, grading exercises, and comprehensive student information management. The system focused on providing an intuitive UX/UI and was built using Django.",
+    "thumbnail": "assets/projects/class-management-thumb.png",
     "gallery": [
-      "assets/projects/unischedule1.png",
-      "assets/projects/unischedule2.png",
-      "assets/projects/unischedule3.png",
-      "assets/projects/unischedule4.png",
-      "assets/projects/unischedule5.png",
-      "assets/projects/unischedule6.png",
-      "assets/projects/unischedule7.png",
-      "assets/projects/unischedule8.png"
+      "assets/projects/class-management1.jpg",
+      "assets/projects/class-management2.jpg",
+      "assets/projects/class-management3.jpg",
+      "assets/projects/class-management4.jpg",
+      "assets/projects/class-management5.jpg",
+      "assets/projects/class-management6.jpg"
     ],
     "visibility": "private",
     "links": {
@@ -145,19 +102,64 @@
         "type": "status"
       },
       {
-        "label": "React",
+        "label": "Python",
         "type": "skill"
       },
       {
-        "label": "Frontend",
+        "label": "Django",
         "type": "skill"
       },
       {
-        "label": "UI Design",
+        "label": "UX/UI",
         "type": "skill"
       },
       {
-        "label": "University",
+        "label": "Web App",
+        "type": "skill"
+      },
+      {
+        "label": "Education",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Foodio",
+    "client": "Personal / Public",
+    "period": "November 2025 - Present",
+    "description": "Foodio is a Flutter-based and web automation platform designed to automate the food reservation process for all users in Iranian universities using the Samad system, eliminating manual reservations and streamlining operations across campuses.",
+    "thumbnail": "assets/projects/foodio-thumb.png",
+    "gallery": [
+      "assets/projects/foodio1.jpg",
+      "assets/projects/foodio2.jpg",
+      "assets/projects/foodio3.jpg",
+      "assets/projects/foodio4.jpg"
+    ],
+    "visibility": "public",
+    "links": {
+      "live": null,
+      "github": "https://github.com/hesamzs/Foodio"
+    },
+    "tags": [
+      {
+        "label": "In Progress",
+        "type": "status"
+      },
+      {
+        "label": "Flutter",
+        "type": "skill"
+      },
+      {
+        "label": "Web Automation",
+        "type": "skill"
+      },
+      {
+        "label": "Python",
+        "type": "skill"
+      },
+      {
+        "label": "Open Source",
         "type": "skill"
       }
     ]
@@ -205,38 +207,6 @@
   },
   {
     "id": 6,
-    "name": "Soybean Image Classification",
-    "client": "University Project",
-    "period": "2024",
-    "description": "Implemented traditional image processing algorithms and machine learning techniques for automated classification and categorization of soybean grains.",
-    "thumbnail": null,
-    "gallery": [],
-    "visibility": "private",
-    "links": {
-      "live": null,
-      "github": null
-    },
-    "tags": [
-      {
-        "label": "Completed",
-        "type": "status"
-      },
-      {
-        "label": "Python",
-        "type": "skill"
-      },
-      {
-        "label": "OpenCV",
-        "type": "skill"
-      },
-      {
-        "label": "scikit-learn",
-        "type": "skill"
-      }
-    ]
-  },
-  {
-    "id": 7,
     "name": "Educational Content Data Pipeline",
     "client": "eltshop.ir",
     "period": "February 2025 - November 2025",
@@ -272,15 +242,56 @@
     ]
   },
   {
-    "id": 8,
-    "name": "Yudbuy",
-    "client": "yudbuy.com",
-    "period": "June 2022 – August 2022",
-    "description": "Designed and implemented pages for a WordPress e-commerce site using Elementor, focusing on layout, UX, and responsive design. The site is no longer live, and all content, branding, and ownership remain with the client.",
-    "thumbnail": "assets/projects/yudbuy-thumb.jpg",
+    "id": 7,
+    "name": "WortSchatz",
+    "client": "Personal",
+    "period": "August 2026 - Present",
+    "description": "WortSchatz is a Persian-first German vocabulary trainer built with Flutter around the Starten Wir (A1/A2) coursebooks. It combines a Leitner spaced-repetition system with an article quiz (der/die/das), full verb conjugation tables, writing practice with voice input, daily streaks and home-screen widgets — all working fully offline with SQLite.",
+    "thumbnail": "assets/projects/wortschatz-thumb.png",
     "gallery": [
-      "assets/projects/yudbuy1.png"
+      "assets/projects/wortschatz1.jpeg",
+      "assets/projects/wortschatz2.jpeg",
+      "assets/projects/wortschatz3.jpeg",
+      "assets/projects/wortschatz4.jpeg",
+      "assets/projects/wortschatz5.jpeg",
+      "assets/projects/wortschatz6.jpeg"
     ],
+    "visibility": "public",
+    "links": {
+      "live": null,
+      "github": "https://github.com/MG-530/WortSchatz"
+    },
+    "tags": [
+      {
+        "label": "In Progress",
+        "type": "status"
+      },
+      {
+        "label": "Flutter",
+        "type": "skill"
+      },
+      {
+        "label": "Dart",
+        "type": "skill"
+      },
+      {
+        "label": "SQLite",
+        "type": "skill"
+      },
+      {
+        "label": "Open Source",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Soybean Image Classification",
+    "client": "University Project",
+    "period": "2024",
+    "description": "Implemented traditional image processing algorithms and machine learning techniques for automated classification and categorization of soybean grains.",
+    "thumbnail": null,
+    "gallery": [],
     "visibility": "private",
     "links": {
       "live": null,
@@ -292,37 +303,35 @@
         "type": "status"
       },
       {
-        "label": "WordPress",
+        "label": "Python",
         "type": "skill"
       },
       {
-        "label": "Elementor",
+        "label": "OpenCV",
         "type": "skill"
       },
       {
-        "label": "E-commerce",
-        "type": "skill"
-      },
-      {
-        "label": "Web Design",
+        "label": "scikit-learn",
         "type": "skill"
       }
     ]
   },
   {
     "id": 9,
-    "name": "Academic Class Management System",
-    "client": "Arsham",
-    "period": "April 2022 - June 2022",
-    "description": "Developed a private web-based system for managing and evaluating academic classes. The platform included session attendance tracking, student exercise submission, Q&A, grading exercises, and comprehensive student information management. The system focused on providing an intuitive UX/UI and was built using Django.",
-    "thumbnail": "assets/projects/class-management-thumb.png",
+    "name": "UniSchedule Planner (Frontend)",
+    "client": "University Project",
+    "period": "October 2025 - December 2025",
+    "description": "A frontend-only university course selection management interface built with React. The system was designed to assist in organizing course schedules by taking instructor names, class definitions, class types, and conflict constraints into account. It focused on providing an intuitive UI for simulating and planning course enrollment scenarios without backend integration.",
+    "thumbnail": "assets/projects/unischedule-thumb.png",
     "gallery": [
-      "assets/projects/class-management1.jpg",
-      "assets/projects/class-management2.jpg",
-      "assets/projects/class-management3.jpg",
-      "assets/projects/class-management4.jpg",
-      "assets/projects/class-management5.jpg",
-      "assets/projects/class-management6.jpg"
+      "assets/projects/unischedule1.png",
+      "assets/projects/unischedule2.png",
+      "assets/projects/unischedule3.png",
+      "assets/projects/unischedule4.png",
+      "assets/projects/unischedule5.png",
+      "assets/projects/unischedule6.png",
+      "assets/projects/unischedule7.png",
+      "assets/projects/unischedule8.png"
     ],
     "visibility": "private",
     "links": {
@@ -335,23 +344,19 @@
         "type": "status"
       },
       {
-          "label": "Python",
-          "type": "skill"
-        },
-      {
-        "label": "Django",
+        "label": "React",
         "type": "skill"
       },
       {
-        "label": "UX/UI",
+        "label": "Frontend",
         "type": "skill"
       },
       {
-        "label": "Web App",
+        "label": "UI Design",
         "type": "skill"
       },
       {
-        "label": "Education",
+        "label": "University",
         "type": "skill"
       }
     ]
@@ -394,6 +399,44 @@
       },
       {
         "label": "UI/UX",
+        "type": "skill"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Yudbuy",
+    "client": "yudbuy.com",
+    "period": "June 2022 – August 2022",
+    "description": "Designed and implemented pages for a WordPress e-commerce site using Elementor, focusing on layout, UX, and responsive design. The site is no longer live, and all content, branding, and ownership remain with the client.",
+    "thumbnail": "assets/projects/yudbuy-thumb.jpg",
+    "gallery": [
+      "assets/projects/yudbuy1.png"
+    ],
+    "visibility": "private",
+    "links": {
+      "live": null,
+      "github": null
+    },
+    "tags": [
+      {
+        "label": "Completed",
+        "type": "status"
+      },
+      {
+        "label": "WordPress",
+        "type": "skill"
+      },
+      {
+        "label": "Elementor",
+        "type": "skill"
+      },
+      {
+        "label": "E-commerce",
+        "type": "skill"
+      },
+      {
+        "label": "Web Design",
         "type": "skill"
       }
     ]
