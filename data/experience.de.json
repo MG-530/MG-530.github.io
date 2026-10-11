@@ -7,12 +7,13 @@
     "period": "Juni 2025 - Heute",
     "duration": "1 Jahr, 4 Monate",
     "location": "Zanjan, Iran",
-    "description": "Konzeption und Entwicklung von Automatisierungssystemen zur Verkaufsdatenintegration und Kundenanalyse.",
+    "description": "Backend-Entwicklung einer internen Vertriebsintelligenz-Plattform mit Python, Django und DRF.",
     "highlights": [
-      "Konzeption und Entwicklung eines webbasierten Systems zur Integration, Analyse und Abstimmung von Verkaufs- und Bankdaten, das 100 % der manuellen Dateneingabe eliminiert und operative Fehler um 20 % reduziert hat.",
-      "Aufbau eines intelligenten Vertriebsassistenten, der Kunden-Datenscraping und -analyse automatisiert hat, mit 10 % höherer Anrufzielgenauigkeit und 5 % höherer Conversion-Rate."
+      "Entwicklung eines Django/DRF-Websystems zur Integration, Analyse und Abstimmung von Vertriebs- und Bankdaten — 100 % weniger manuelle Eingabe, 20 % weniger operative Fehler.",
+      "Aufbau einer automatisierten Vertriebsassistenten-Pipeline (Selenium-Scraper + Django-REST-API) mit 10 % besserer Anrufzielgenauigkeit und 5 % höherer Conversion-Rate.",
+      "Design von PostgreSQL-Datenmodellen und geplanten Scraping-Jobs; Deployment mit Docker auf einem Linux-Server."
     ],
-    "skills": ["Python", "Django", "DRF", "RPA", "Data Scraping", "Selenium", "PostgreSQL"]
+    "skills": ["Python", "Django", "DRF", "PostgreSQL", "Selenium", "Docker", "REST API", "RPA"]
   },
   {
     "id": 2,
@@ -22,12 +23,11 @@
     "period": "April 2025 - Heute",
     "duration": "1 Jahr, 6 Monate",
     "location": "Iran",
-    "description": "Laufender WordPress-Support und -Wartung — Entwicklung, Anpassung, Optimierung und WooCommerce-Verbesserungen für Kunden-Websites.",
+    "description": "Laufender Support für 5 WordPress-/WooCommerce-Kunden-Websites — Entwicklung, Anpassung und Performance.",
     "highlights": [
-      "Entwicklung, Anpassung, Optimierung und Implementierungsaufgaben über WordPress-Websites hinweg mit hoher Qualität.",
-      "Entwicklung und Optimierung verschiedener WooCommerce-Bausteine zur Verbesserung von Shop-Performance und Nutzererfahrung."
+      "Betreuung und Weiterentwicklung von 5 produktiven WordPress-Sites (PHP, MySQL, Elementor): Feature-Entwicklung, Bugfixes und WooCommerce-Optimierungen."
     ],
-    "skills": ["WordPress", "WooCommerce", "PHP", "Elementor", "JavaScript"]
+    "skills": ["WordPress", "WooCommerce", "PHP", "MySQL", "JavaScript"]
   },
   {
     "id": 3,
@@ -37,12 +37,12 @@
     "period": "Februar 2025 - November 2025",
     "duration": "9 Monate",
     "location": "Iran",
-    "description": "Aufbau von Datenpipelines und KI-Modulen für die Verarbeitung von Bildungsinhalten und Metadaten-Generierung.",
+    "description": "Aufbau von Python-Datenpipelines und KI-Modulen für die Verarbeitung von Bildungsinhalten.",
     "highlights": [
-      "Aufbau einer Datenpipeline zum Scrapen und Normalisieren von Bildungsinhalten aus verschiedenen Online-Quellen, die die Datenzugriffszeit um 70 % reduziert und das verarbeitete Datenvolumen verdreifacht hat.",
-      "Konzeption und Implementierung von KI-Modulen zur automatischen Generierung neuer Metadatenfelder und Anreicherung von Trainingsdatensätzen."
+      "Aufbau einer Python-Pipeline (Selenium + Pandas) zum Scrapen und Normalisieren von Bildungsinhalten — 70 % kürzere Datenzugriffszeiten, dreifaches Datenvolumen.",
+      "Konzeption von KI-Modulen zur automatischen Metadaten-Generierung und Anreicherung von Trainingsdatensätzen."
     ],
-    "skills": ["Python", "Data Scraping", "AI/ML", "Pandas", "NumPy"]
+    "skills": ["Python", "Selenium", "Pandas", "NumPy", "Data Scraping"]
   },
   {
     "id": 4,
@@ -52,11 +52,10 @@
     "period": "März 2021 - August 2023",
     "duration": "2 Jahre, 5 Monate",
     "location": "Iran",
-    "description": "Anpassung und Entwicklung von WordPress-Themes und Betreuung mehrerer E-Commerce- und Unternehmenswebsites.",
+    "description": "Vollzeit-WordPress-Entwickler für 2 E-Commerce- und Unternehmenswebsites.",
     "highlights": [
-      "Anpassung und Entwicklung von WordPress-Themes mit Elementor und eigenem Code (PHP, HTML, CSS) für spezifische Kundenanforderungen und Detailkorrekturen.",
-      "Betreuung und Weiterentwicklung der Inhalte mehrerer E-Commerce- und Unternehmenswebsites."
+      "Entwicklung und Anpassung von WordPress-Themes und -Plugins (PHP, HTML, CSS, jQuery) für 2 produktive Sites — vom Layout bis zur Funktionalität."
     ],
-    "skills": ["WordPress", "PHP", "HTML", "CSS", "Elementor"]
+    "skills": ["WordPress", "PHP", "HTML", "CSS", "jQuery"]
   }
 ]

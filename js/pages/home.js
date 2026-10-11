@@ -18,8 +18,8 @@ const SKILL_ICONS = {
   'Git': { icon: 'devicon-git-plain', colored: true },
   'Selenium': { icon: 'devicon-selenium-original', colored: true },
   'Arch Linux': { icon: 'devicon-archlinux-plain', colored: true },
+  'Linux (Arch)': { icon: 'devicon-archlinux-plain', colored: true },
   'JavaScript': { icon: 'devicon-javascript-plain', colored: true },
-  'Rust': { icon: 'devicon-rust-original', colored: false, invertOnLight: true },
   'WordPress': { icon: 'devicon-wordpress-plain', colored: true },
   'WooCommerce': { svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent)"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>' },
   'RPA': { svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color:var(--accent)"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M12 12h.01"/><path d="M17 12h.01"/><path d="M7 12h.01"/></svg>' },
@@ -34,7 +34,7 @@ const SKILL_RATINGS = {
   'SQLite': 80, 'Docker': 70, 'Git': 90, 'Selenium': 85, 'JavaScript': 75,
   'Machine Learning': 75, 'OpenCV': 70, 'TensorFlow': 65, 'PyTorch': 65,
   'scikit-learn': 75, 'NumPy': 80, 'Pandas': 80, 'WordPress': 85,
-  'RPA': 85, 'Data Scraping': 85, 'Rust': 45, 'Arch Linux': 70,
+  'RPA': 85, 'Data Scraping': 85, 'Linux (Arch)': 70,
 };
 
 function getSkillIcon(name) {
@@ -111,9 +111,10 @@ export async function renderHome() {
   const certCount = certs.length + '+';
 
   const allSkills = [
-    ...profile.skills.core.map(cleanSkillName),
-    ...profile.skills.frameworks,
-    ...profile.skills.databases,
+    ...(profile.skills.backend || []).map(cleanSkillName),
+    ...(profile.skills.databases || []),
+    ...(profile.skills.automation || []),
+    ...(profile.skills.tools || []),
   ];
   const uniqueSkills = [...new Set(allSkills)];
 
@@ -124,7 +125,7 @@ export async function renderHome() {
     .slice(0, 10)
     .map(([name, level]) => ({ name, level }));
 
-  const langItems = profile.skills.languages
+  const langItems = (profile.skills.programmingLanguages || [])
     .map(
       (l) => '<div class="lang-item">' +
         '<span class="lang-name">' + esc(l.name) + '</span>' +

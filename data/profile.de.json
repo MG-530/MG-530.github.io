@@ -1,10 +1,10 @@
 {
   "name": "Seyed Mohammad Ghoreishi",
-  "title": "Python-Entwickler",
-  "bio": "Full-Stack-Entwickler mit Schwerpunkt Python und Django/DRF, mit praktischer Erfahrung in der Entwicklung von Softwarelösungen, Prozessautomatisierung (RPA) und Data Scraping. Praxiserfahrung in Machine Learning und Computer Vision (OpenCV, scikit-learn, PyTorch/TensorFlow) sowie RAG- und LLM-Experimenten. Begeistert davon, KI in Webanwendungen zu integrieren und intelligente, datengetriebene Produkte zu entwickeln.",
+  "title": "Python-/Django-Backend-Entwickler",
+  "bio": "Python-/Django-Backend-Entwickler mit praktischer Erfahrung in der REST-API-Entwicklung (Django, DRF), PostgreSQL, Docker und Selenium-basierter Automatisierung, erworben in Freelance-Projekten seit 2025. B.Sc. Informatik (Universität Guilan, 2026). Mitwirkender Autor eines arXiv-Preprints zu einer Python-Bibliothek für Soft Clustering. Zusätzliche Erfahrung mit Machine Learning, Computer Vision und RAG-/LLM-Experimenten.",
   "email": "mohammad.ghoreishi530@gmail.com",
   "phone": "+98 903 315 8258",
-  "location": "Iran",
+  "location": "Zanjan, Iran",
   "links": {
     "linkedin": "https://linkedin.com/in/mg530",
     "github": "https://github.com/MG-530",
@@ -12,22 +12,56 @@
   },
   "resumeFile": "assets/resume.pdf",
   "skills": {
-    "core": ["Python (Advanced)", "Robotic Process Automation (RPA)", "Machine Learning (ML)", "Data Scraping", "API Development (REST)", "Full-Stack Web Development"],
-    "frameworks": ["Django", "DRF", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV", "NumPy", "Pandas"],
-    "databases": ["PostgreSQL", "SQLite", "Docker", "Git", "Selenium", "Arch Linux"],
-    "languages": [
+    "backend": ["Python", "Django", "Django REST Framework (DRF)", "REST-API-Design", "pytest"],
+    "databases": ["PostgreSQL", "SQLite", "SQL", "Django ORM"],
+    "automation": ["Selenium", "Data Scraping", "RPA", "Web-Automatisierung"],
+    "ml": ["Machine Learning", "OpenCV", "scikit-learn", "NumPy", "Pandas", "PyTorch", "TensorFlow"],
+    "tools": ["Git", "Docker", "Linux (Arch)", "GitHub Actions"],
+    "spokenLanguages": [
+      { "name": "English", "level": "B2" },
+      { "name": "German", "level": "A2" },
+      { "name": "Persian", "level": "Native" }
+    ],
+    "programmingLanguages": [
       { "name": "Python", "level": "Advanced" },
       { "name": "JavaScript", "level": "Intermediate" },
-      { "name": "Rust", "level": "Basic" }
+      { "name": "PHP", "level": "Intermediate" }
     ]
   },
   "education": {
     "degree": "Bachelor of Science: Informatik",
     "university": "Universität Guilan, Iran",
-    "period": "Abschluss Februar 2026",
-    "gpa": "16.24 / 20",
+    "period": "Oktober 2022 - Februar 2026",
+    "gpa": "16.24 / 20 (≈2.1 deutsche Skala, inoffiziell)",
+    "note": "Bis August 2023 Vollzeitbeschäftigt; ab Februar 2025 Freelance-Tätigkeit neben dem letzten Studienjahr.",
     "coursework": ["Datenstrukturen", "Algorithmen", "Softwaretechnik", "Datenbanksysteme", "Künstliche Intelligenz", "Maschinelles Lernen"]
   },
+  "selectedProjects": [
+    {
+      "name": "SCPP — Soft-Clustering-Python-Bibliothek",
+      "role": "Mitwirkender",
+      "period": "2024 - 2026",
+      "description": "Open-Source-Bibliothek mit über 40 Soft-Clustering-Algorithmen hinter einer einheitlichen API. Beiträge zu Code, Tests (pytest) und Doku. arXiv-Preprint: arXiv:2607.19620.",
+      "tech": ["Python", "NumPy", "scikit-learn", "pytest", "Open Source"],
+      "url": "https://github.com/soft-clustering/soft-clustering"
+    },
+    {
+      "name": "E-Commerce-Shop (Django)",
+      "role": "Entwickler",
+      "period": "2024",
+      "description": "E-Commerce-Webshop mit Django: Produktkatalog, Warenkorb und Bestellablauf. Full-Stack-Django-Projekt mit serverseitigem Rendering und relationalen Datenmodellen.",
+      "tech": ["Python", "Django", "HTML/CSS", "E-commerce"],
+      "url": "https://github.com/MG-530/E-commerce-Shop-by-Django"
+    },
+    {
+      "name": "Foodio — Essensreservierungs-Automatisierung",
+      "role": "Entwickler",
+      "period": "November 2025 - Heute",
+      "description": "Automatisierungsplattform für universitäre Essensreservierungen (Samad-System). Python-basierte Web-Automatisierung eliminiert manuelle Reservierungsschritte. GitHub-Actions-Pipelines für automatische Builds und Releases.",
+      "tech": ["Python", "Web Automation", "Flutter", "GitHub Actions"],
+      "url": "https://github.com/hesamzs/Foodio"
+    }
+  ],
   "publications": [
     {
       "title": "SCPP: A Unified Python Library for Soft Clustering",

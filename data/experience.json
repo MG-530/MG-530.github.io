@@ -7,12 +7,13 @@
     "period": "June 2025 - Present",
     "duration": "1 year, 4 months",
     "location": "Zanjan, Iran",
-    "description": "Designed and developed automation systems for sales data integration and customer analysis.",
+    "description": "Backend development for an internal sales-intelligence platform using Python, Django, and DRF.",
     "highlights": [
-      "Designed and developed a web-based system to integrate, analyze, and reconcile sales and banking data, eliminating 100% manual data entry and reducing operational errors by 20%.",
-      "Built an intelligent sales assistant system that automated customer data scraping and analysis, resulting in 10% higher call targeting accuracy and a 5% increase in conversion rate."
+      "Developed a Django/DRF web system to integrate, analyze, and reconcile sales and banking data, eliminating 100% of manual data entry and reducing operational errors by 20%.",
+      "Built an automated sales-assistant pipeline (Selenium scrapers + Django REST API) that improved call-targeting accuracy by 10% and conversion rate by 5%.",
+      "Designed PostgreSQL data models and scheduled scraping jobs; deployed with Docker on a Linux server."
     ],
-    "skills": ["Python", "Django", "DRF", "RPA", "Data Scraping", "Selenium", "PostgreSQL"]
+    "skills": ["Python", "Django", "DRF", "PostgreSQL", "Selenium", "Docker", "REST API", "RPA"]
   },
   {
     "id": 2,
@@ -22,12 +23,11 @@
     "period": "April 2025 - Present",
     "duration": "1 year, 6 months",
     "location": "Iran",
-    "description": "Ongoing WordPress support and maintenance — development, customization, optimization, and WooCommerce improvements for client websites.",
+    "description": "Ongoing support for 5 client WordPress/WooCommerce sites — development, customization, and performance work.",
     "highlights": [
-      "Handled development, customization, optimization, and implementation tasks across WordPress sites with a high level of quality.",
-      "Developed and optimized different parts of WooCommerce to improve store performance and user experience."
+      "Maintained and extended 5 production WordPress sites (PHP, MySQL, Elementor), handling feature development, bug fixes, and WooCommerce store optimizations."
     ],
-    "skills": ["WordPress", "WooCommerce", "PHP", "Elementor", "JavaScript"]
+    "skills": ["WordPress", "WooCommerce", "PHP", "MySQL", "JavaScript"]
   },
   {
     "id": 3,
@@ -37,12 +37,12 @@
     "period": "February 2025 - November 2025",
     "duration": "9 months",
     "location": "Iran",
-    "description": "Built data pipelines and AI modules for educational content processing and metadata generation.",
+    "description": "Built Python data pipelines and AI modules for educational content processing.",
     "highlights": [
-      "Established a data pipeline for scraping and normalizing educational content from various online sources, reducing data access time by 70% and tripling (3x) the processed data volume.",
-      "Designed and implemented AI modules to automatically generate new metadata fields, enriching training datasets."
+      "Built a Python pipeline (Selenium + Pandas) to scrape and normalize educational content, cutting data-access time by 70% and tripling processed volume.",
+      "Designed AI modules to auto-generate metadata fields, enriching training datasets."
     ],
-    "skills": ["Python", "Data Scraping", "AI/ML", "Pandas", "NumPy"]
+    "skills": ["Python", "Selenium", "Pandas", "NumPy", "Data Scraping"]
   },
   {
     "id": 4,
@@ -52,11 +52,10 @@
     "period": "March 2021 - August 2023",
     "duration": "2 years, 5 months",
     "location": "Iran",
-    "description": "Customized and developed WordPress themes and managed multiple e-commerce and corporate websites.",
+    "description": "Full-time WordPress developer for 2 e-commerce and corporate sites.",
     "highlights": [
-      "Customized and developed WordPress themes using Elementor and custom code (PHP, HTML, CSS) to address specific client requirements and fix detailed issues.",
-      "Managed and developed content for multiple e-commerce and corporate websites."
+      "Developed and customized WordPress themes and plugins (PHP, HTML, CSS, jQuery) for 2 production sites, from layout to functionality."
     ],
-    "skills": ["WordPress", "PHP", "HTML", "CSS", "Elementor"]
+    "skills": ["WordPress", "PHP", "HTML", "CSS", "jQuery"]
   }
 ]

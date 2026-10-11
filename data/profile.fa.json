@@ -1,10 +1,10 @@
 {
   "name": "سید محمد قریشی",
-  "title": "توسعه‌دهنده پایتون",
-  "bio": "توسعه‌دهنده فول‌استک با تمرکز بر پایتون و جنگو/DRF، با تجربه عملی در توسعه راهکارهای نرم‌افزاری، اتوماسیون فرآیندها (RPA) و استخراج داده. آشنا با یادگیری ماشین و بینایی ماشین (OpenCV، scikit-learn، PyTorch/TensorFlow) و آزمایش‌های RAG و مدل‌های زبانی بزرگ. علاقه‌مند به ترکیب هوش مصنوعی با اپلیکیشن‌های وب برای ساخت محصولات هوشمند و داده‌محور.",
+  "title": "توسعه‌دهنده بک‌اند پایتون/جنگو",
+  "bio": "توسعه‌دهنده بک‌اند پایتون/جنگو با تجربه عملی در توسعه REST API با جنگو و DRF، PostgreSQL، Docker و اتوماسیون مبتنی بر Selenium در پروژه‌های فریلنس از ۱۴۰۴. کارشناسی علوم کامپیوتر (دانشگاه گیلان، ۱۴۰۴). نویسنده همکار پیش‌چاپ arXiv درباره کتابخانه پایتون خوشه‌بندی نرم. آشنایی جانبی با یادگیری ماشین، بینایی ماشین و آزمایش‌های RAG/LLM.",
   "email": "mohammad.ghoreishi530@gmail.com",
   "phone": "+98 903 315 8258",
-  "location": "ایران",
+  "location": "زنجان، ایران",
   "links": {
     "linkedin": "https://linkedin.com/in/mg530",
     "github": "https://github.com/MG-530",
@@ -12,26 +12,60 @@
   },
   "resumeFile": "assets/resume.pdf",
   "skills": {
-    "core": ["Python (Advanced)", "Robotic Process Automation (RPA)", "Machine Learning (ML)", "Data Scraping", "API Development (REST)", "Full-Stack Web Development"],
-    "frameworks": ["Django", "DRF", "Flask", "TensorFlow", "PyTorch", "scikit-learn", "OpenCV", "NumPy", "Pandas"],
-    "databases": ["PostgreSQL", "SQLite", "Docker", "Git", "Selenium", "Arch Linux"],
-    "languages": [
+    "backend": ["Python", "Django", "Django REST Framework (DRF)", "طراحی REST API", "pytest"],
+    "databases": ["PostgreSQL", "SQLite", "SQL", "Django ORM"],
+    "automation": ["Selenium", "استخراج داده", "RPA", "اتوماسیون وب"],
+    "ml": ["یادگیری ماشین", "OpenCV", "scikit-learn", "NumPy", "Pandas", "PyTorch", "TensorFlow"],
+    "tools": ["Git", "Docker", "لینوکس (آرچ)", "GitHub Actions"],
+    "spokenLanguages": [
+      { "name": "English", "level": "B2" },
+      { "name": "German", "level": "A2" },
+      { "name": "Persian", "level": "Native" }
+    ],
+    "programmingLanguages": [
       { "name": "Python", "level": "Advanced" },
       { "name": "JavaScript", "level": "Intermediate" },
-      { "name": "Rust", "level": "Basic" }
+      { "name": "PHP", "level": "Intermediate" }
     ]
   },
   "education": {
     "degree": "کارشناسی علوم کامپیوتر",
     "university": "دانشگاه گیلان، ایران",
-    "period": "فارغ‌التحصیل بهمن ۱۴۰۴",
-    "gpa": "16.24 از 20",
+    "period": "مهر ۱۴۰۱ - بهمن ۱۴۰۴",
+    "gpa": "16.24 از 20 (≈2.1 مقیاس آلمان، تبدیل غیررسمی)",
+    "note": "تا مرداد ۱۴۰۲ تمام‌وقت کار می‌کردم؛ از بهمن ۱۴۰۳ فریلنس را در کنار سال آخر تحصیل آغاز کردم.",
     "coursework": ["ساختمان داده", "الگوریتم‌ها", "مهندسی نرم‌افزار", "سیستم‌های پایگاه داده", "هوش مصنوعی", "یادگیری ماشین"]
   },
+  "selectedProjects": [
+    {
+      "name": "SCPP — کتابخانه پایتون خوشه‌بندی نرم",
+      "role": "مشارکت‌کننده",
+      "period": "۱۴۰۳ - ۱۴۰۵",
+      "description": "کتابخانه متن‌باز با بیش از ۴۰ الگوریتم خوشه‌بندی نرم پشت یک API واحد. مشارکت در کد، تست (pytest) و مستندات. پیش‌چاپ arXiv: arXiv:2607.19620.",
+      "tech": ["Python", "NumPy", "scikit-learn", "pytest", "Open Source"],
+      "url": "https://github.com/soft-clustering/soft-clustering"
+    },
+    {
+      "name": "فروشگاه اینترنتی (جنگو)",
+      "role": "توسعه‌دهنده",
+      "period": "۱۴۰۳",
+      "description": "فروشگاه اینترنتی ساخته‌شده با جنگو: کاتالوگ محصولات، سبد خرید و فرآیند سفارش. پروژه فول‌استک جنگو با رندر سمت سرور و مدل‌های داده رابطه‌ای.",
+      "tech": ["Python", "Django", "HTML/CSS", "E-commerce"],
+      "url": "https://github.com/MG-530/E-commerce-Shop-by-Django"
+    },
+    {
+      "name": "Foodio — اتوماسیون رزرو غذا",
+      "role": "توسعه‌دهنده",
+      "period": "آبان ۱۴۰۴ - تاکنون",
+      "description": "پلتفرم اتوماسیون رزرو غذای دانشگاهی (سامانه صمت). اتوماسیون وب مبتنی بر پایتون برای حذف رزرو دستی. پایپ‌لاین GitHub Actions برای بیلد و انتشار خودکار.",
+      "tech": ["Python", "Web Automation", "Flutter", "GitHub Actions"],
+      "url": "https://github.com/hesamzs/Foodio"
+    }
+  ],
   "publications": [
     {
       "title": "SCPP: A Unified Python Library for Soft Clustering",
-      "venue": "arXiv:2607.19620 · 2026",
+      "venue": "arXiv:2607.19620 · ۱۴۰۴",
       "role": "نویسنده همکار",
       "url": "https://arxiv.org/abs/2607.19620"
     }
