@@ -790,6 +790,12 @@ html[data-theme="light"] .skill-icon-img.invert-on-light {
   color: var(--text-muted);
 }
 
+.edu-item + .edu-item {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
 .edu-degree {
   font-size: 0.95rem;
   font-weight: 600;

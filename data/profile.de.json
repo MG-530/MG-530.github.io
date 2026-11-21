@@ -1,7 +1,7 @@
 {
   "name": "Seyed Mohammad Ghoreishi",
   "title": "Python-/Django-Backend-Entwickler",
-  "bio": "Python-/Django-Backend-Entwickler mit praktischer Erfahrung in der REST-API-Entwicklung (Django, DRF), PostgreSQL, Docker und Selenium-basierter Automatisierung, erworben in Freelance-Projekten seit 2025. B.Sc. Informatik (Universität Guilan, 2026). Mitwirkender Autor eines arXiv-Preprints zu einer Python-Bibliothek für Soft Clustering. Zusätzliche Erfahrung mit Machine Learning, Computer Vision und RAG-/LLM-Experimenten.",
+  "bio": "Python-/Django-Backend-Entwickler mit praktischer Erfahrung in der REST-API-Entwicklung (Django, DRF), PostgreSQL, Docker und Selenium-basierter Automatisierung, erworben in Freelance-Projekten seit 2025. B.Sc. Informatik (Universität Guilan, 2026). Derzeit Masterabschluss in Künstlicher Intelligenz am Institute for Advanced Studies in Basic Sciences, Zanjan. Mitwirkender Autor eines arXiv-Preprints zu einer Python-Bibliothek für Soft Clustering. Zusätzliche Erfahrung mit Machine Learning, Computer Vision und RAG-/LLM-Experimenten.",
   "email": "mohammad.ghoreishi530@gmail.com",
   "phone": "+98 903 315 8258",
   "location": "Zanjan, Iran",
@@ -28,14 +28,21 @@
       { "name": "PHP", "level": "Intermediate" }
     ]
   },
-  "education": {
-    "degree": "Bachelor of Science: Informatik",
-    "university": "Universität Guilan, Iran",
-    "period": "Oktober 2022 - Februar 2026",
-    "gpa": "16.24 / 20 (≈2.1 deutsche Skala, inoffiziell)",
-    "note": "Bis August 2023 Vollzeitbeschäftigt; ab Februar 2025 Freelance-Tätigkeit neben dem letzten Studienjahr.",
-    "coursework": ["Datenstrukturen", "Algorithmen", "Softwaretechnik", "Datenbanksysteme", "Künstliche Intelligenz", "Maschinelles Lernen"]
-  },
+  "education": [
+    {
+      "degree": "Masterabschluss, Künstliche Intelligenz",
+      "university": "Institute for Advanced Studies in Basic Sciences, Zanjan",
+      "period": "Oktober 2026 – Heute"
+    },
+    {
+      "degree": "Bachelor of Science: Informatik",
+      "university": "Universität Guilan, Iran",
+      "period": "Oktober 2022 - Februar 2026",
+      "gpa": "16.24 / 20 (≈2.1 deutsche Skala, inoffiziell)",
+      "note": "Bis August 2023 Vollzeitbeschäftigt; ab Februar 2025 Freelance-Tätigkeit neben dem letzten Studienjahr.",
+      "coursework": ["Datenstrukturen", "Algorithmen", "Softwaretechnik", "Datenbanksysteme", "Künstliche Intelligenz", "Maschinelles Lernen"]
+    }
+  ],
   "selectedProjects": [
     {
       "name": "SCPP — Soft-Clustering-Python-Bibliothek",

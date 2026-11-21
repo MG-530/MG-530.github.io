@@ -207,7 +207,7 @@ export async function renderHome() {
         '</div>' +
         '<div class="stat-item">' +
           '<span class="stat-number">' + esc(t('home.degreeShort')) + '</span>' +
-          '<span class="stat-label">' + esc(t('home.computerScience')) + '</span>' +
+          '<span class="stat-label">' + esc(t('home.artificialIntelligence')) + '</span>' +
         '</div>' +
       '</div>' +
 
@@ -229,12 +229,17 @@ export async function renderHome() {
 
         '<div class="detail-card fade-in">' +
           '<h3 class="detail-card-title">' + esc(t('home.education')) + '</h3>' +
-          '<div class="edu-degree">' + esc(profile.education.degree) + '</div>' +
-          '<div class="edu-university">' + esc(profile.education.university) + '</div>' +
-          '<div class="edu-details">' + esc(profile.education.period) + ' &middot; ' + esc(t('home.gpa')) + ': ' + esc(profile.education.gpa) + '</div>' +
-          '<div class="skill-list" style="margin-top: 12px;">' +
-            profile.education.coursework.map(c => '<span class="skill-chip">' + esc(c) + '</span>').join('') +
-          '</div>' +
+          (Array.isArray(profile.education) ? profile.education : [profile.education]).map(edu =>
+            '<div class="edu-item">' +
+              '<div class="edu-degree">' + esc(edu.degree) + '</div>' +
+              '<div class="edu-university">' + esc(edu.university) + '</div>' +
+              '<div class="edu-details">' + esc(edu.period) + (edu.gpa ? ' &middot; ' + esc(t('home.gpa')) + ': ' + esc(edu.gpa) : '') + '</div>' +
+              (edu.coursework && edu.coursework.length ?
+                '<div class="skill-list" style="margin-top: 12px;">' +
+                  edu.coursework.map(c => '<span class="skill-chip">' + esc(c) + '</span>').join('') +
+                '</div>' : '') +
+            '</div>'
+          ).join('') +
         '</div>' +
 
         '<div class="detail-card fade-in">' +
